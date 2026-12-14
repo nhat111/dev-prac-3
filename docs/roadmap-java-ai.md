@@ -45,14 +45,14 @@
 
 ## 3. Lộ trình 3 giai đoạn (chi tiết; lịch ngày ở PLAN-AI.md)
 
+### Giai đoạn 1.5 (A35–A36): Code cùng AI
+- Học Claude Code (khoá Academy), dùng AI coding tool cho 1 feature không phải bài tập; ghi lại chỗ AI sai và cách kiểm soát. Tin "AI-native engineer" hỏi đúng kỹ năng này.
+
 ### Giai đoạn 1 (A37–A46): Framework & RAG cho thật
 - Viết lại `LlmClient` của Lab 13 bằng **Spring AI** *và* **LangChain4j** (2 branch) → ghi so sánh: abstraction, khả năng test, khả năng đổi provider, độ "magic".
 - Nâng RAG: chunking theo heading, metadata (loại chính sách, ngày hiệu lực), hybrid search trên Postgres (pgvector + full-text), reranking.
 - Mở rộng eval: đo **retrieval** (chunk đúng có nằm trong top-k?) tách riêng với **generation** (câu trả lời có đúng & có trích dẫn?).
 - **Deliverable:** `ai-track/01-rag-report.md` — bảng chỉ số trước/sau mỗi cải tiến.
-
-### Giai đoạn 1.5 (A35–A36): Code cùng AI
-- Học Claude Code (khoá Academy), dùng AI coding tool cho 1 feature không phải bài tập; ghi lại chỗ AI sai và cách kiểm soát. Tin "AI-native engineer" hỏi đúng kỹ năng này.
 
 ### Giai đoạn 2 (A47–A58): Agents, MCP, Security
 - **MCP server** cho order-service: tool `getOrder`, `listMyOrders`, `createReturnRequest`, resource `policies/*`. Chạy với 1 MCP client (desktop AI app hoặc client tự viết). Quyền: tool chạy dưới danh tính user (tái dùng JWT Lab 05).
