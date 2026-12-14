@@ -52,6 +52,8 @@ Template: [`SUBMISSION`](templates/SUBMISSION.md) · [`Design Doc`](templates/DE
 Từ Day 10 trở đi **chỉ có 1 domain: Order System**. App `order-service` sẽ lớn dần: API → test → design scale → tách microservice → SQS → resilience → Docker/CI → AI. Giống dự án thật: quyết định sai ở Day 10 sẽ "đau" ở Day 16/20 — và đó chính là bài học.
 
 ## Yêu cầu môi trường
+Hướng dẫn cài từng bước (Windows): [`docs/SETUP.md`](docs/SETUP.md).
+
 - JDK 21, Maven 3.9+, Docker (MySQL, LocalStack, Testcontainers)
 - IDE: IntelliJ (khuyến nghị), VisualVM / JDK Mission Control cho Day 24
 
