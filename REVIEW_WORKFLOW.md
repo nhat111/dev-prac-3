@@ -4,7 +4,7 @@
 2. **Commit nhỏ, message rõ** (`refactor: extract DiscountPolicy from OrderProcessor`). Reviewer đọc lịch sử commit để đánh giá *quá trình*, không chỉ kết quả.
 3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ `templates/SUBMISSION.md`). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
 4. **Chạy `mvn verify`** (hoặc lệnh của lab) — bài nộp đỏ build sẽ bị trả lại.
-5. Nói với Claude: **"review D02"** (hoặc push lên GitHub và gửi link repo/PR).
+5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong `PROMPTS.md`** (hoặc nhắn "review D02" nếu Claude đọc được repo).
 
 ## Claude sẽ review theo khung
 | Tiêu chí | Trọng số |

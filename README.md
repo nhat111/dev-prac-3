@@ -9,6 +9,8 @@ dev-prac-3/
 ├── docs/syllabus/           # Syllabus gốc (CSV, đã bỏ thông tin người phụ trách)
 ├── PLAN.md                  # Lộ trình 45 ngày + deliverable + Definition of Done
 ├── REVIEW_WORKFLOW.md       # Cách nộp bài để được review/phản biện
+├── PROMPTS.md               # Mẫu tin nhắn khi học/review với Claude (gói Free)
+├── tools/review-pack.ps1    # Gom diff + SUBMISSION + test thành file để dán vào chat
 ├── docs/                    # Theory guide từng Unit (câu hỏi tự trả lời, không phải đáp án)
 ├── quizzes/                 # Quiz cuối mỗi Unit (KHÔNG có đáp án — nộp để chấm)
 ├── templates/               # SUBMISSION, Design Doc, ADR, Incident report
