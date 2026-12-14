@@ -29,7 +29,42 @@ scoop install maven
 Hoặc thủ công: tải zip "Binary" ở maven.apache.org → giải nén vào `C:\tools\apache-maven-3.9.x` → thêm `...\bin` vào `Path`.
 Kiểm tra: `mvn -v` → phải thấy `Apache Maven 3.9.x` và `Java version: 21`.
 
-### 4. IntelliJ IDEA
+### 4. Editor: VS Code hoặc IntelliJ (chọn 1)
+
+#### Cách A — VS Code
+```powershell
+winget install --id Microsoft.VisualStudioCode -e
+# mở lại terminal rồi cài extension:
+code --install-extension vscjava.vscode-java-pack        # Java: language server, debug, test, Maven
+code --install-extension vmware.vscode-boot-dev-pack     # Spring Boot: dashboard, gợi ý application.yml
+code --install-extension ms-azuretools.vscode-docker     # xem container/compose (cần từ A7)
+```
+Mở **thư mục gốc repo** (`code .` trong `dev-prac-3`), đợi góc dưới báo Java *Ready*. Lần đầu nó import 5 module Maven, mất vài phút.
+
+Chỉ định JDK 21 cho project: `Ctrl+Shift+P` → **Preferences: Open User Settings (JSON)**, thêm (sửa đường dẫn cho khớp máy bạn):
+```jsonc
+"java.configuration.runtimes": [
+  { "name": "JavaSE-21", "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.x-hotspot", "default": true }
+],
+"java.configuration.updateBuildConfiguration": "automatic"
+```
+Để trong **User settings**, đừng tạo `.vscode/settings.json` trong repo vì `.gitignore` đã bỏ qua `.vscode/` và đường dẫn JDK mỗi máy mỗi khác.
+
+Dùng hằng ngày:
+| Việc | Trong VS Code |
+|------|---------------|
+| Chạy/debug app | Mở class `*Application` → bấm **Run / Debug** phía trên `main`, hoặc tab **Spring Boot Dashboard** |
+| Chạy với profile `mysql` | Debug → *create a launch.json* → thêm `"args": "--spring.profiles.active=mysql"` |
+| Chạy test | Tab **Testing** (bình) hoặc nút ▶ cạnh từng `@Test` |
+| Maven | Panel **Maven** ở Explorer, hoặc gõ thẳng `mvn ...` trong terminal (`` Ctrl+` ``) |
+| Terminal | Mặc định là PowerShell, mọi lệnh trong file này chạy được luôn |
+
+Lỗi hay gặp với VS Code:
+- Báo đỏ lung tung / không nhận class sau khi sửa `pom.xml`: `Ctrl+Shift+P` → **Java: Clean Java Language Server Workspace** → Restart.
+- Báo `JavaSE-21 not found`: sai `path` trong `java.configuration.runtimes`.
+- Lab12 (A25) vẫn cần VisualVM/JMC (Đợt 4), VS Code không có profiler sẵn.
+
+#### Cách B — IntelliJ IDEA
 ```powershell
 winget install --id JetBrains.IntelliJIDEA.Community -e
 ```

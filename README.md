@@ -55,7 +55,7 @@ Từ Day 10 trở đi **chỉ có 1 domain: Order System**. App `order-service` 
 Hướng dẫn cài từng bước (Windows): [`docs/SETUP.md`](docs/SETUP.md).
 
 - JDK 21, Maven 3.9+, Docker (MySQL, LocalStack, Testcontainers)
-- IDE: IntelliJ (khuyến nghị), VisualVM / JDK Mission Control cho Day 24
+- Editor: VS Code (+ Extension Pack for Java) hoặc IntelliJ; VisualVM / JDK Mission Control cho Day 24
 
 ```bash
 mvn -q verify          # build toàn bộ module Java (lab01,02,03, order-service, lab12)
