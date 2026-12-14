@@ -1,23 +1,18 @@
-# Review Workflow — cách nộp bài để được review & phản biện
+# Quy trình mỗi ngày (bản gọn)
 
-1. **Branch theo ngày plan đang theo (cột A trong PLAN-AI.md):** `git checkout -b a09-spring-api` (từ `main`). Bài Lite: ghi rõ phần đã làm/bỏ trong SUBMISSION.
-2. **Commit nhỏ, message rõ** (`refactor: extract DiscountPolicy from OrderProcessor`). Reviewer đọc lịch sử commit để đánh giá *quá trình*, không chỉ kết quả.
-3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ [`templates/SUBMISSION.md`](templates/SUBMISSION.md)). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
-4. **Chạy `mvn verify`** (hoặc lệnh của lab) — bài nộp đỏ build sẽ bị trả lại.
-5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong [`PROMPTS.md`](PROMPTS.md)** (hoặc nhắn "review A09" nếu Claude đọc được repo).
+**1. Học:** mở chat mới, dán mẫu **Học** trong [`PROMPTS.md`](PROMPTS.md) + câu hỏi của ngày (trong `docs/unitX`).
+**2. Tự làm:** viết note (`submissions/aNN-notes.md`) hoặc code ngay trên `main`, rồi:
+```powershell
+git add -A; git commit -m "a01: notes"; git push
+```
+**3. Review:** dán note/code vào chat bằng mẫu **Review** → sửa theo góp ý → trả lời 3 câu phản biện ngay trong chat → tick ✅ dòng của ngày đó trong [`PLAN-AI.md`](PLAN-AI.md).
 
-## Claude sẽ review theo khung
-| Tiêu chí | Trọng số |
-|----------|----------|
-| Đúng yêu cầu & DoD (PLAN.md; bài Lite theo phạm vi ghi trong PLAN-AI.md) | 30% |
-| Thiết kế / trade-off (lý do quyết định) | 25% |
-| Chất lượng code & test | 25% |
-| Hiểu sâu — trả lời câu hỏi phản biện | 20% |
+## Quy ước
+- Làm thẳng trên `main`, không cần branch. (Thử nghiệm lớn, dễ phải bỏ — ví dụ đổi framework ở A35–A36 — thì mới tạo branch.)
+- `SUBMISSION.md` **chỉ bắt buộc cho lab lớn:** `order-service`, `lab05-security`, `lab07-system-design`, `lab13-ai-integration`. Lab khác: câu hỏi trong README lab trả lời trong chat review hoặc vài dòng ở commit message.
+- Diff code dài (> ~300 dòng): dùng [`tools/review-pack.ps1`](tools/review-pack.ps1) để gom và chia phần: `.\tools\review-pack.ps1 -Lab labs/<lab> -RunTests -Base HEAD~3` (so với 3 commit trước).
+- Chỉ cập nhật Tracking của `PLAN-AI.md`. Bảng bên [`PLAN.md`](PLAN.md) đồng bộ một lần khi nào cần đi đánh giá Dev3.
+- Kẹt quá 45': xin hint (level 1 → 2 → 3). Lỗi môi trường (Docker, Maven…): hỏi luôn, không cần tự vật lộn.
 
-Mỗi lần review sẽ có:
-- **Điểm /10** + mức (Dev2 / Dev2.5 / Dev3).
-- **Must-fix** (bug, sai concept), **Should-fix**, **Nit**.
-- **3–5 câu hỏi phản biện** kiểu interviewer — trả lời bằng văn bản trong `SUBMISSION.md` mục "Defense".
-- Quiz: chấm từng câu, giải thích câu sai.
-
-> Nguyên tắc: Claude không đưa lời giải đầy đủ trước khi bạn nộp. Kẹt quá 45' thì hỏi **gợi ý** (hint level 1 → 2 → 3).
+## Claude review theo khung
+Điểm /10 · **Must-fix** / Should-fix / Nit · 3 câu phản biện. Tiêu chí: đúng yêu cầu (DoD trong `PLAN.md`), lý do thiết kế, chất lượng code/test, độ hiểu sâu.

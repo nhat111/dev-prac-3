@@ -1,8 +1,8 @@
 # PLAN-AI — Trục chính: Java Backend → Java AI Engineer (64 ngày)
 
 > **Đây là plan đang theo.** [`PLAN.md`](PLAN.md) (Dev3, 47 ngày) được giữ nguyên để **theo dõi**: mỗi ngày D ở đó được đánh dấu Full / Lite / ⏸ Defer theo plan này, phần ⏸ làm bù sau nếu vẫn đi đánh giá Dev3.
-> **Đánh số:** ngày `A1…A64`. Branch: `a09-spring-api`; nhắn review: "review A09". Cột **← D** trỏ về ngày tương ứng trong [`PLAN.md`](PLAN.md) (README lab/DoD/tiêu chí lấy ở đó).
-> **Nhịp:** 5 ngày/tuần → ~13 tuần. Quy tắc giữ nguyên: tự làm trước, nộp `SUBMISSION.md`, review theo [`PROMPTS.md`](PROMPTS.md).
+> **Đánh số:** ngày `A1…A64`; commit message bắt đầu bằng `a09: ...`. Cột **← D** trỏ về ngày tương ứng trong [`PLAN.md`](PLAN.md) (README lab/DoD/tiêu chí lấy ở đó).
+> **Nhịp:** 5 ngày/tuần → ~13 tuần. Mỗi ngày 3 bước: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
 
 ## Vì sao cắt như vậy
 Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời gọi LLM trong production cần mỗi ngày: async/timeout/concurrency, Spring + test, **security** (agent & tool), cache/rate limit, queue + retry + idempotency, Docker/CI. **Lite** phần cần hiểu nhưng ít dùng trực tiếp (refactor sâu, MySQL deadlock, microservices split, AWS rộng, perf debugging). **Defer** phần thuần Dev3.
@@ -106,7 +106,7 @@ Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời g�
 ---
 
 ## Tracking
-| A | Status | Branch/Commit | Review score | Ghi chú |
+| A | Status | Commit | Review score | Ghi chú |
 |---|--------|---------------|--------------|---------|
 | 1 | ⬜ | | | |
 | 2 | ⬜ | | | |

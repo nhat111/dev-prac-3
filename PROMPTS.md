@@ -1,11 +1,29 @@
-# PROMPTS — mẫu tin nhắn khi học với Claude (gói Free, không đọc được repo)
+# PROMPTS — mẫu tin nhắn khi học với Claude
 
-Nguyên tắc: **mỗi chat = 1 việc**, luôn dán **Context** trước, chỉ gửi đúng phần cần, gom câu hỏi vào 1 tin để tiết kiệm lượt.
-Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Must-fix ghi vào Tracking của [`PLAN-AI.md`](PLAN-AI.md) (và cập nhật Status bên [`PLAN.md`](PLAN.md)) và `SUBMISSION.md`.
+## ⚡ Bản gọn — dùng hằng ngày
+
+**Học**
+```
+Mình tự học Java → AI Engineer. Hôm nay: A__ — <chủ đề>.
+Làm mentor: giảng ngắn từng phần, hỏi lại mình 1 câu sau mỗi phần. Không đưa lời giải bài lab trước khi mình nộp.
+<dán câu hỏi trong docs/unitX hoặc đề task trong README lab>
+```
+
+**Review**
+```
+Review bài A__: chỉ ra chỗ sai, chỗ hời hợt, và hỏi mình 3 câu phản biện.
+<dán note / code / review-pack>
+```
+
+Hai mẫu trên là đủ cho hầu hết các ngày. Các mẫu dưới chỉ dùng **khi cần**.
 
 ---
 
-## 0. Context (dán đầu MỌI chat mới)
+# Mẫu chi tiết (khi cần)
+
+Repo là bộ nhớ: Claude bản free không nhớ chat cũ → tiến độ ghi ở Tracking của [`PLAN-AI.md`](PLAN-AI.md); chat dài thì dùng mẫu 9 để xin tóm tắt.
+
+## 0. Context đầy đủ (khi chat cần nhiều bối cảnh)
 ```
 [Context] Mình đang chuyển sang Java AI Engineer theo PLAN-AI.md (64 ngày, vẫn theo dõi chuẩn Dev3) — repo public: github.com/nhat111/dev-prac-3.
 Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB.
@@ -52,9 +70,10 @@ Cho mình hint level <1|2|3>. Không viết lời giải hoàn chỉnh.
 ```
 
 ## 4. Review bài (sau khi xong lab)
-PowerShell, ở gốc repo, trên branch bài làm:
+Diff dài thì dùng script (ở gốc repo). Làm trên `main` nên so với N commit trước bằng `-Base HEAD~N`:
 ```powershell
-.\tools\review-pack.ps1 -Lab labs/lab01-clean-code -RunTests   # tạo review-pack.md và copy vào clipboard
+git log --oneline -5                                                   # đếm số commit của bài
+.\tools\review-pack.ps1 -Lab labs/lab01-clean-code -Base HEAD~3 -RunTests   # tạo review-pack.md, copy vào clipboard
 ```
 Diff dài → script tự chia `review-pack-1-of-N.md`… Gửi lần lượt, mỗi phần 1 tin.
 ```

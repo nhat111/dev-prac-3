@@ -3,9 +3,9 @@
 > 🔀 **Trục chính hiện tại: [`PLAN-AI.md`](PLAN-AI.md) (Java AI Engineer, 64 ngày).** File này giữ nguyên để theo dõi tiến độ chuẩn Dev3 — xem cột *AI mode* trong bảng Tracking cuối file.
 
 **Nhịp:** 5 ngày/tuần → ~9.5 tuần. Theory: 1.5–2h đọc + viết note. Lab: 2–4h.
-**Quy tắc vàng:** Không xem lời giải trước khi tự làm. Mỗi lab có `SUBMISSION.md` (template trong [`templates/`](templates/)).
+**Quy tắc vàng:** Không xem lời giải trước khi tự làm. Quy trình mỗi ngày: [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md).
 
-> **Cách đánh số:** Cột **D** là ngày theo plan 47 ngày này — dùng cho tên branch (`d14-spring-api`) và khi nhắn "review D14".
+> **Cách đánh số:** Cột **D** là ngày theo plan 47 ngày này .
 > Cột **Syl.** là ngày trong syllabus gốc ([`docs/syllabus/schedule.csv`](docs/syllabus/schedule.csv)) — các README lab/docs ghi theo số này.
 > Ngày **Buffer**: sửa bài theo review, làm quiz, trả lời câu phản biện (Defense). Không có gì để sửa → học trước unit sau.
 

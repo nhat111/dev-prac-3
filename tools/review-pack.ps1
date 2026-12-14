@@ -3,12 +3,13 @@
   Gom thông tin cần review (commit, diff, SUBMISSION.md, kết quả test) thành file Markdown để dán vào chat.
 
 .EXAMPLE
-  .\tools\review-pack.ps1 -Lab labs/lab01-clean-code -RunTests
+  .\tools\review-pack.ps1 -Lab labs/lab01-clean-code -Base HEAD~3 -RunTests   # làm trên main: so với 3 commit trước
+  .\tools\review-pack.ps1 -Lab labs/lab01-clean-code -RunTests                 # làm trên branch: so với main
   .\tools\review-pack.ps1 -Lab labs/order-service -Base main -MaxLines 400
   .\tools\review-pack.ps1 -Lab submissions                  # bài lý thuyết / quiz
 
 .NOTES
-  Chạy từ thư mục gốc repo, trên branch bài làm (vd d02-clean-code). Tương thích Windows PowerShell 5.1 và PowerShell 7.
+  Chạy từ thư mục gốc repo. Làm thẳng trên main thì truyền -Base HEAD~N (N = số commit của bài). Tương thích Windows PowerShell 5.1 và PowerShell 7.
   Nếu bị chặn chạy script: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 #>
 param(
@@ -35,7 +36,7 @@ Set-Location $repoRoot
 $Lab = $Lab.Replace("\", "/").TrimEnd("/")
 if (-not (Test-Path $Lab)) { throw "Không tìm thấy thư mục '$Lab' (tính từ gốc repo $repoRoot)" }
 $branch = (Invoke-Git @("rev-parse", "--abbrev-ref", "HEAD")) | Select-Object -First 1
-if ($branch -eq $Base) { Write-Warning "Bạn đang ở nhánh '$Base' — diff so với chính nó sẽ rỗng. Hãy checkout nhánh bài làm." }
+if ($branch -eq $Base) { throw "Đang ở nhánh '$Base' nên diff so với chính nó sẽ rỗng. Dùng -Base HEAD~N (N = số commit của bài, xem: git log --oneline -5)." }
 $mergeBase = (Invoke-Git @("merge-base", $Base, "HEAD")) | Select-Object -First 1
 
 # --- Thu thập ------------------------------------------------------------

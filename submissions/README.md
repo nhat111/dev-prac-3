@@ -5,7 +5,7 @@ Nơi lưu bài **không thuộc lab code**: note lý thuyết, quiz đã làm, t
 | Loại | Tên file | Ví dụ |
 |------|----------|-------|
 | Note lý thuyết | `a<NN>-notes.md` (theo PLAN-AI) hoặc `d<NN>-notes.md` (theo PLAN) | `a03-notes.md` |
-| Quiz | làm thẳng trong `../quizzes/unitX.md` trên branch của ngày đó | |
+| Quiz | làm thẳng trong `../quizzes/unitX.md` rồi commit | |
 | Tóm tắt unit (prompt 9 trong PROMPTS.md) | `unitX-summary.md` | `unit2-summary.md` |
 | Final review | `final-review.md` | |
 

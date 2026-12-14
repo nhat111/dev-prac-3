@@ -5,7 +5,7 @@ mvn -pl labs/order-service spring-boot:run                 # H2 in-memory
 mvn -pl labs/order-service spring-boot:run -Dspring-boot.run.profiles=mysql   # MySQL của lab04 (port 3307)
 ```
 
-Mỗi giai đoạn làm trên **branch riêng** và merge vào `main` sau review — code giai đoạn sau xây trên giai đoạn trước.
+Làm thẳng trên `main`, commit theo ngày (`a09: ...`) — code giai đoạn sau xây trên giai đoạn trước.
 
 ## Day 10 — Spring Boot API (~180')
 Trước khi code: viết trong SUBMISSION ≥8 vấn đề của `ProductController` & entity hiện tại.

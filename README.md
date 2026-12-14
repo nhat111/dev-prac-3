@@ -1,6 +1,6 @@
 # Java Backend → AI Engineer — Self-Study Workspace
 
-Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer** theo [`PLAN-AI.md`](PLAN-AI.md) (64 ngày), vẫn theo dõi chuẩn Dev3 trong [`PLAN.md`](PLAN.md). Mỗi lab nộp cho Claude review & phản biện.
+Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer** theo [`PLAN-AI.md`](PLAN-AI.md) (64 ngày), vẫn theo dõi chuẩn Dev3 trong [`PLAN.md`](PLAN.md). Mỗi ngày: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
 
 ## Cấu trúc
 
@@ -11,7 +11,7 @@ Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](
 | [`PLAN.md`](PLAN.md) | Plan Dev3 47 ngày — giữ để theo dõi (Full / Lite / ⏸) |
 | [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) | Cách nộp bài để được review & phản biện |
 | [`PROMPTS.md`](PROMPTS.md) | Mẫu tin nhắn khi học/review với Claude (gói Free) |
-| [`tools/review-pack.ps1`](tools/review-pack.ps1) | Gom diff + SUBMISSION + kết quả test thành file để dán vào chat |
+| [`tools/review-pack.ps1`](tools/review-pack.ps1) | Gom diff + kết quả test thành file để dán vào chat (chỉ khi diff code dài) |
 | [`docs/syllabus/`](docs/syllabus/) | Syllabus gốc (CSV, đã bỏ thông tin người phụ trách) |
 | [`docs/roadmap-java-ai.md`](docs/roadmap-java-ai.md) | Định hướng Java AI Engineer |
 
