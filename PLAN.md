@@ -1,5 +1,7 @@
 # PLAN — FT_Java Dev2 → Dev3 (47 ngày tự học + OJT)
 
+> 🔀 **Trục chính hiện tại: `PLAN-AI.md` (Java AI Engineer, 64 ngày).** File này giữ nguyên để theo dõi tiến độ chuẩn Dev3 — xem cột *AI mode* trong bảng Tracking cuối file.
+
 **Nhịp:** 5 ngày/tuần → ~9.5 tuần. Theory: 1.5–2h đọc + viết note. Lab: 2–4h.
 **Quy tắc vàng:** Không xem lời giải trước khi tự làm. Mỗi lab có `SUBMISSION.md` (template trong `templates/`).
 
@@ -111,8 +113,54 @@
 ---
 
 ## Tracking
-| D | Status | Branch/Commit | Review score | Ghi chú |
-|---|--------|---------------|--------------|---------|
-| 1 | ⬜ | | | |
-| 2 | ⬜ | | | |
-| … | | | | |
+> Plan đang theo là **`PLAN-AI.md`**. Cột *AI mode* cho biết ngày này làm ở đâu bên plan AI. Status: ⬜ chưa · ✅ xong · 🟡 xong bản Lite · ⏸ hoãn (làm bù sau).
+
+| D | AI mode | Status | Branch/Commit | Review score | Ghi chú |
+|---|---------|--------|---------------|--------------|---------|
+| 1 | Lite → A1 | ⬜ | | | |
+| 2 | ⏸ | ⏸ | | | |
+| 3 | Lite → A1 | ⬜ | | | |
+| 4 | Lite → A2 | ⬜ | | | |
+| 5 | ⏸ (quiz → A26) | ⏸ | | | |
+| 6 | Full → A3 | ⬜ | | | |
+| 7 | Full → A4 | ⬜ | | | |
+| 8 | Full → A5 | ⬜ | | | |
+| 9 | Lite → A6 | ⬜ | | | |
+| 10 | Lite → A7 | ⬜ | | | |
+| 11 | ⏸ | ⏸ | | | |
+| 12 | ⏸ (quiz → A26) | ⏸ | | | |
+| 13 | Full → A8 | ⬜ | | | |
+| 14 | Full → A9 | ⬜ | | | |
+| 15 | Full → A10 | ⬜ | | | |
+| 16 | Full → A11 | ⬜ | | | |
+| 17 | Full → A11 | ⬜ | | | |
+| 18 | Full → A12 | ⬜ | | | |
+| 19 | ⏸ (quiz → A26) | ⏸ | | | |
+| 20 | Full → A13 | ⬜ | | | |
+| 21 | Full → A14 | ⬜ | | | |
+| 22 | Full → A15 | ⬜ | | | |
+| 23 | Lite → A16 | ⬜ | | | |
+| 24 | Lite → A17 | ⬜ | | | |
+| 25 | ⏸ | ⏸ | | | |
+| 26 | ⏸ | ⏸ | | | |
+| 27 | Lite → A18 | ⬜ | | | |
+| 28 | Lite → A19 | ⬜ | | | |
+| 29 | ⏸ | ⏸ | | | |
+| 30 | Full → A20 | ⬜ | | | |
+| 31 | Full → A21 | ⬜ | | | |
+| 32 | Full → A22 | ⬜ | | | |
+| 33 | ⏸ (quiz → A26) | ⏸ | | | |
+| 34 | Lite → A23 | ⬜ | | | |
+| 35 | Lite → A23–24 | ⬜ | | | |
+| 36 | Lite → A25 | ⬜ | | | |
+| 37 | Lite → A25 | ⬜ | | | |
+| 38 | ⏸ | ⏸ | | | |
+| 39 | ⏸ | ⏸ | | | |
+| 40 | Full → A27 | ⬜ | | | |
+| 41 | Full → A28 | ⬜ | | | |
+| 42 | Full → A29 | ⬜ | | | |
+| 43 | Full → A30–31 | ⬜ | | | |
+| 44 | Full → A32 | ⬜ | | | |
+| 45 | Full → A33 | ⬜ | | | |
+| 46 | Full → A34 | ⬜ | | | |
+| 47 | Full → A34 | ⬜ | | | |

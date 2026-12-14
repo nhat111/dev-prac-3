@@ -1,15 +1,15 @@
 # PROMPTS — mẫu tin nhắn khi học với Claude (gói Free, không đọc được repo)
 
 Nguyên tắc: **mỗi chat = 1 việc**, luôn dán **Context** trước, chỉ gửi đúng phần cần, gom câu hỏi vào 1 tin để tiết kiệm lượt.
-Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Must-fix ghi vào `PLAN.md` (Tracking) và `SUBMISSION.md`.
+Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Must-fix ghi vào Tracking của `PLAN-AI.md` (và cập nhật Status bên `PLAN.md`) và `SUBMISSION.md`.
 
 ---
 
 ## 0. Context (dán đầu MỌI chat mới)
 ```
-[Context] Mình tự học Java Dev2→Dev3 theo plan 47 ngày (repo public: github.com/nhat111/dev-prac-3).
+[Context] Mình đang chuyển sang Java AI Engineer theo PLAN-AI.md (64 ngày, vẫn theo dõi chuẩn Dev3) — repo public: github.com/nhat111/dev-prac-3.
 Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB.
-Đang ở: D__ — <tên bài> (Syllabus Day __).
+Đang ở: A__ (= D__ bên PLAN.md) — <tên bài>, mode <Full|Lite>.
 Vai trò của bạn: mentor Java backend senior. KHÔNG đưa lời giải đầy đủ trước khi mình nộp bài;
 mình xin gợi ý theo level 1 (hướng nghĩ) → 2 (kỹ thuật/API) → 3 (khung code).
 Trả lời bằng tiếng Việt, code/thuật ngữ giữ tiếng Anh. Ngắn gọn, đi thẳng vào ý.
@@ -63,11 +63,11 @@ Review bài D__ theo khung trong REVIEW_WORKFLOW.md:
 - Điểm /10 + mức (Dev2 / Dev2.5 / Dev3)
 - Must-fix / Should-fix / Nit (kèm file:dòng)
 - 3–5 câu hỏi phản biện kiểu interviewer
-Đối chiếu với Definition of Done: <copy dòng DoD trong PLAN.md>
+Đối chiếu với Definition of Done: <copy dòng DoD của ngày D tương ứng trong PLAN.md; bài Lite thì nêu phần đã làm>
 (Nếu có nhiều phần: "Đây là phần 1/N, đợi đủ rồi mới review.")
 <dán review-pack.md>
 ```
-Sau review: ghi điểm + Must-fix vào bảng Tracking của `PLAN.md`; trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
+Sau review: ghi điểm + Must-fix vào Tracking của `PLAN-AI.md`, đổi Status ngày D bên `PLAN.md` (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
 
 ## 5. Bảo vệ bài (trả lời phản biện)
 ```

@@ -1,13 +1,14 @@
 # FT_Java — Dev2 → Dev3 Self-Study Workspace
 
-Workspace tự học theo syllabus **FT_Java v3 (2026-08-03)**. Mục tiêu: tự làm hết 47 ngày (Unit 1–7, xem `PLAN.md`) trước OJT, mỗi lab nộp cho Claude review & phản biện.
+Workspace tự học theo syllabus **FT_Java v3 (2026-08-03)**. Mục tiêu chính: **chuyển sang Java AI Engineer** theo `PLAN-AI.md` (64 ngày), vẫn theo dõi chuẩn Dev3 trong `PLAN.md`. Mỗi lab nộp cho Claude review & phản biện.
 
 ## Cấu trúc
 
 ```
 dev-prac-3/
 ├── docs/syllabus/           # Syllabus gốc (CSV, đã bỏ thông tin người phụ trách)
-├── PLAN.md                  # Lộ trình 47 ngày + deliverable + Definition of Done
+├── PLAN-AI.md               # ⭐ Plan đang theo: Java AI Engineer, 64 ngày (A1–A64)
+├── PLAN.md                  # Plan Dev3 47 ngày — giữ để theo dõi (Full/Lite/⏸)
 ├── REVIEW_WORKFLOW.md       # Cách nộp bài để được review/phản biện
 ├── PROMPTS.md               # Mẫu tin nhắn khi học/review với Claude (gói Free)
 ├── tools/review-pack.ps1    # Gom diff + SUBMISSION + test thành file để dán vào chat
@@ -32,7 +33,7 @@ dev-prac-3/
     └── lab13-ai-integration/    Day 26–27 — tích hợp LLM API vào backend
 ```
 
-> Ghi chú: "Day N" trong cây thư mục = ngày theo syllabus gốc; "DN" = ngày theo `PLAN.md` (47 ngày).
+> Ghi chú: "Day N" trong cây thư mục = ngày theo syllabus gốc; "DN" = ngày theo `PLAN.md` (Dev3); "AN" = ngày theo `PLAN-AI.md` (đang theo).
 
 ## Ý tưởng xuyên suốt
 Từ Day 10 trở đi **chỉ có 1 domain: Order System**. App `order-service` sẽ lớn dần: API → test → design scale → tách microservice → SQS → resilience → Docker/CI → AI. Giống dự án thật: quyết định sai ở Day 10 sẽ "đau" ở Day 16/20 — và đó chính là bài học.
@@ -45,5 +46,5 @@ Từ Day 10 trở đi **chỉ có 1 domain: Order System**. App `order-service` 
 mvn -q verify          # build toàn bộ module Java (lab01,02,03, order-service, lab12)
 ```
 
-Bắt đầu: đọc `PLAN.md` → `REVIEW_WORKFLOW.md` → `PROMPTS.md` → `docs/unit1-foundation.md`.
+Bắt đầu: đọc `PLAN-AI.md` → `REVIEW_WORKFLOW.md` → `PROMPTS.md` → `docs/unit1-foundation.md`.
 Sau khoá học: `docs/roadmap-java-ai.md` — định hướng Java AI Engineer.

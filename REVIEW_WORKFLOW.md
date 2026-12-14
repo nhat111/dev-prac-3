@@ -1,15 +1,15 @@
 # Review Workflow — cách nộp bài để được review & phản biện
 
-1. **Branch theo ngày plan (cột D trong PLAN.md):** `git checkout -b d02-clean-code` (từ `main`).
+1. **Branch theo ngày plan đang theo (cột A trong PLAN-AI.md):** `git checkout -b a09-spring-api` (từ `main`). Bài Lite: ghi rõ phần đã làm/bỏ trong SUBMISSION.
 2. **Commit nhỏ, message rõ** (`refactor: extract DiscountPolicy from OrderProcessor`). Reviewer đọc lịch sử commit để đánh giá *quá trình*, không chỉ kết quả.
 3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ `templates/SUBMISSION.md`). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
 4. **Chạy `mvn verify`** (hoặc lệnh của lab) — bài nộp đỏ build sẽ bị trả lại.
-5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong `PROMPTS.md`** (hoặc nhắn "review D02" nếu Claude đọc được repo).
+5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong `PROMPTS.md`** (hoặc nhắn "review A09" nếu Claude đọc được repo).
 
 ## Claude sẽ review theo khung
 | Tiêu chí | Trọng số |
 |----------|----------|
-| Đúng yêu cầu & DoD trong PLAN.md | 30% |
+| Đúng yêu cầu & DoD (PLAN.md; bài Lite theo phạm vi ghi trong PLAN-AI.md) | 30% |
 | Thiết kế / trade-off (lý do quyết định) | 25% |
 | Chất lượng code & test | 25% |
 | Hiểu sâu — trả lời câu hỏi phản biện | 20% |

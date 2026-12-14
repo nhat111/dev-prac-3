@@ -16,3 +16,19 @@ E-commerce flash sale. Viết `design.md` (đã copy template) + ≥2 ADR trong 
 7. Diagram (Mermaid OK).
 
 > Phản biện sẽ tập trung vào **con số** và **trade-off**, không phải số lượng box trên diagram.
+
+---
+
+## 🔀 Đề biến thể AI (dùng cho `PLAN-AI.md` A16)
+Thiết kế **AI Support Platform** cho shop trên (dùng cùng template `design.md`, ≥2 ADR):
+- 500k DAU; ~20k ghi chú/khiếu nại mỗi ngày, peak sau flash sale gấp 10×. Mỗi note: phân loại + tóm tắt + gợi ý câu trả lời có trích dẫn chính sách (RAG).
+- LLM: model local (~1–2 request song song/GPU) **và** 1 provider cloud có rate limit theo token/phút, giá theo token, đôi khi lỗi 429/5xx, p99 ~20s.
+- Yêu cầu: không mất note; CSKH thấy kết quả < 2 phút ở p95 ngày thường; chi phí cloud ≤ $X/ngày (tự đặt X và tính); không gửi PII ra ngoài.
+
+Bắt buộc trả lời:
+1. Ước lượng: token/ngày, request/phút peak, chi phí cloud/ngày, số GPU local cần nếu bỏ cloud.
+2. Kiến trúc: API → queue → worker → LLM gateway (rate limit theo token, retry, fallback local↔cloud, cache) → lưu kết quả. Vẽ diagram.
+3. Backpressure khi peak 10×: xếp hàng, ưu tiên (HIGH urgency trước?), xuống cấp (chỉ phân loại, bỏ gợi ý trả lời).
+4. RAG: index chính sách ở đâu, cập nhật chính sách mới thì re-index thế nào, version tài liệu.
+5. Failure modes: provider cloud chết 1h, vector DB chậm, model trả rác hàng loạt (phát hiện bằng metric gì?).
+6. ADR gợi ý: local vs cloud vs hybrid; đồng bộ vs async; cache theo hash vs semantic cache.

@@ -1,4 +1,4 @@
-# Lab 13 — AI Integration & Final Review (plan D40–D47, Syl. Day 25–27)
+# Lab 13 — AI Integration & Final Review (PLAN-AI A27–A34 · PLAN D40–D47 · Syl. Day 25–27)
 
 > 💸 **Free, không cần mua API key.** LLM chạy local bằng **Ollama**, endpoint **tương thích OpenAI** (`/v1/chat/completions`) → đổi sang provider trả phí sau này chỉ cần đổi `base-url` + `api-key`.
 

@@ -1,4 +1,6 @@
-# Roadmap: Java Backend → Java AI Engineer (sau D47 / song song OJT)
+# Roadmap: Java Backend → Java AI Engineer
+
+> Lịch theo ngày của roadmap này nằm trong **`PLAN-AI.md`**: GĐ1 = Phase 2 (A35–A44), GĐ2 = Phase 3 (A45–A54), GĐ3 = Phase 4 (A55–A64). Mục 3 dưới đây là phần mô tả chi tiết.
 
 > Mảng này thay đổi rất nhanh: tên thư viện, API, model đổi theo quý. Roadmap tập trung vào **kỹ năng nền ít lỗi thời**; version cụ thể luôn kiểm tra lại tài liệu chính thức lúc bắt đầu học.
 
@@ -22,21 +24,21 @@
 | Cloud AI | **AWS Bedrock** (hợp với track AWS của khoá): Knowledge Bases, Guardrails, Agents; hoặc API trực tiếp của các provider | Lab 09 |
 | Hiệu năng & chi phí | streaming, caching (exact/semantic), batching, chọn model theo tác vụ (nhỏ/rẻ vs lớn/chất lượng), rate limit | Lab 13 Must-4, Should-2 |
 
-## 3. Lộ trình 3 giai đoạn (~12 tuần, 6–8h/tuần, chạy song song OJT)
+## 3. Lộ trình 3 giai đoạn (chi tiết; lịch ngày ở PLAN-AI.md)
 
-### Giai đoạn 1 (tuần 1–4): Framework & RAG cho thật
+### Giai đoạn 1 (A35–A44): Framework & RAG cho thật
 - Viết lại `LlmClient` của Lab 13 bằng **Spring AI** *và* **LangChain4j** (2 branch) → ghi so sánh: abstraction, khả năng test, khả năng đổi provider, độ "magic".
 - Nâng RAG: chunking theo heading, metadata (loại chính sách, ngày hiệu lực), hybrid search trên Postgres (pgvector + full-text), reranking.
 - Mở rộng eval: đo **retrieval** (chunk đúng có nằm trong top-k?) tách riêng với **generation** (câu trả lời có đúng & có trích dẫn?).
 - **Deliverable:** `ai-track/01-rag-report.md` — bảng chỉ số trước/sau mỗi cải tiến.
 
-### Giai đoạn 2 (tuần 5–8): Agents, MCP, Security
+### Giai đoạn 2 (A45–A54): Agents, MCP, Security
 - **MCP server** cho order-service: tool `getOrder`, `listMyOrders`, `createReturnRequest`, resource `policies/*`. Chạy với 1 MCP client (desktop AI app hoặc client tự viết). Quyền: tool chạy dưới danh tính user (tái dùng JWT Lab 05).
 - **Agent CSKH**: đọc ghi chú → tra đơn → tra chính sách → đề xuất hành động; hành động có rủi ro (hoàn tiền) **bắt buộc người duyệt**; giới hạn số bước & chi phí mỗi phiên.
 - **Red-team chính mình**: viết ≥15 test tấn công (prompt injection trực tiếp/gián tiếp qua tài liệu RAG, đòi dữ liệu người khác, ép gọi tool sai) → chạy trong CI với fake model + định kỳ với model thật.
 - **Deliverable:** demo video 3' + `ai-track/02-agent-security.md`.
 
-### Giai đoạn 3 (tuần 9–12): LLMOps & Production
+### Giai đoạn 3 (A55–A64): LLMOps & Production
 - Observability đầy đủ: trace mỗi request (app → retrieval → LLM → tool), dashboard token/cost/latency/fallback rate theo prompt version.
 - **Prompt CI**: thay prompt → pipeline chạy eval set → fail nếu accuracy giảm quá ngưỡng (giống regression test).
 - Thử 1 provider cloud (Bedrock hoặc API trực tiếp, dùng free tier/credit nếu có, **đặt budget alert**) song song Ollama → so sánh chất lượng/latency/chi phí trên cùng eval set.
