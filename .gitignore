@@ -6,3 +6,8 @@ target/
 *.hprof
 .env
 review-pack*.md
+# secrets (JWT signing keys, env files)
+*.pem
+*.key
+*.p12
+*.jks

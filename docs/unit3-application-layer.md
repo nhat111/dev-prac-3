@@ -23,3 +23,16 @@
 7. Coverage có ý nghĩa gì / không có ý nghĩa gì. Mutation testing (PIT) là gì?
 
 ## Day 12 — Lab: test cho `order-service` + Quiz `quizzes/unit3.md`
+
+## Security deep-dive (plan D20–D21, bổ sung ngoài syllabus — đọc trước khi làm `labs/lab05-security`)
+1. Authentication vs Authorization; 401 vs 403.
+2. Spring Security filter chain: request đi qua những filter nào; `SecurityContextHolder` & `ThreadLocal` (chuyện gì xảy ra với `@Async`/virtual thread?).
+3. Session + cookie vs JWT Bearer: trade-off (revoke, kích thước, CSRF, scale ngang).
+4. JWT: header/payload/signature; HS256 vs RS256; claims chuẩn (`sub`, `exp`, `iat`, `jti`, `aud`, `iss`); vì sao **không** để dữ liệu nhạy cảm trong payload.
+5. OAuth2 / OIDC ở mức khái niệm: authorization server vs resource server, các grant (authorization code + PKCE, client credentials), access vs refresh token.
+6. Password storage: hash vs encrypt; BCrypt/Argon2, salt, work factor.
+7. Authorization: role-based vs attribute/ownership-based; **IDOR/BOLA**; `@PreAuthorize` và method security.
+8. CORS vs CSRF — chống cái gì, khi nào cần.
+9. OWASP API Security Top 10 (2023): đọc lướt cả 10, nắm kỹ API1 (BOLA), API2 (Broken Authentication), API3 (Broken Object Property Level Authorization — liên quan DTO!), API4 (Unrestricted Resource Consumption — liên quan rate limit/page size).
+
+**Tài liệu:** Spring Security reference (Architecture, Resource Server JWT); OWASP API Security Top 10 2023; OWASP Password Storage Cheat Sheet.

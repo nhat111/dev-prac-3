@@ -7,7 +7,7 @@ Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Mus
 
 ## 0. Context (dán đầu MỌI chat mới)
 ```
-[Context] Mình tự học Java Dev2→Dev3 theo plan 45 ngày (repo public: github.com/nhat111/dev-prac-3).
+[Context] Mình tự học Java Dev2→Dev3 theo plan 47 ngày (repo public: github.com/nhat111/dev-prac-3).
 Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB.
 Đang ở: D__ — <tên bài> (Syllabus Day __).
 Vai trò của bạn: mentor Java backend senior. KHÔNG đưa lời giải đầy đủ trước khi mình nộp bài;
