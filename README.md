@@ -1,13 +1,13 @@
 # FT_Java — Dev2 → Dev3 Self-Study Workspace
 
-Workspace tự học theo syllabus **FT_Java v3 (2026-08-03)**. Mục tiêu: tự làm hết 27 ngày (Unit 1–7) trước OJT, mỗi lab nộp cho Claude review & phản biện.
+Workspace tự học theo syllabus **FT_Java v3 (2026-08-03)**. Mục tiêu: tự làm hết 45 ngày (Unit 1–7, xem `PLAN.md`) trước OJT, mỗi lab nộp cho Claude review & phản biện.
 
 ## Cấu trúc
 
 ```
 dev-prac-3/
 ├── docs/syllabus/           # Syllabus gốc (CSV, đã bỏ thông tin người phụ trách)
-├── PLAN.md                  # Lộ trình 27 ngày + deliverable + Definition of Done
+├── PLAN.md                  # Lộ trình 45 ngày + deliverable + Definition of Done
 ├── REVIEW_WORKFLOW.md       # Cách nộp bài để được review/phản biện
 ├── docs/                    # Theory guide từng Unit (câu hỏi tự trả lời, không phải đáp án)
 ├── quizzes/                 # Quiz cuối mỗi Unit (KHÔNG có đáp án — nộp để chấm)

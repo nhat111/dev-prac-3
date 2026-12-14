@@ -1,10 +1,10 @@
 # Review Workflow — cách nộp bài để được review & phản biện
 
-1. **Branch theo ngày:** `git checkout -b day02-clean-code` (từ `main`).
+1. **Branch theo ngày plan (cột D trong PLAN.md):** `git checkout -b d02-clean-code` (từ `main`).
 2. **Commit nhỏ, message rõ** (`refactor: extract DiscountPolicy from OrderProcessor`). Reviewer đọc lịch sử commit để đánh giá *quá trình*, không chỉ kết quả.
 3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ `templates/SUBMISSION.md`). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
 4. **Chạy `mvn verify`** (hoặc lệnh của lab) — bài nộp đỏ build sẽ bị trả lại.
-5. Nói với Claude: **"review day 02"** (hoặc push lên GitHub và gửi link repo/PR).
+5. Nói với Claude: **"review D02"** (hoặc push lên GitHub và gửi link repo/PR).
 
 ## Claude sẽ review theo khung
 | Tiêu chí | Trọng số |

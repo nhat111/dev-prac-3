@@ -1,0 +1,1 @@
+Đặt ~10 file chính sách giả (`return-policy.md`, `shipping-fee.md`, `refund.md`, `warranty.md`...) — tự viết, mỗi file 100–300 chữ, có con số cụ thể (số ngày, mức phí) để kiểm tra model trích dẫn đúng hay bịa.
