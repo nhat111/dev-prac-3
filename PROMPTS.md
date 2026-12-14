@@ -25,7 +25,7 @@ Repo là bộ nhớ: Claude bản free không nhớ chat cũ → tiến độ gh
 
 ## 0. Context đầy đủ (khi chat cần nhiều bối cảnh)
 ```
-[Context] Mình đang chuyển sang Java AI Engineer theo PLAN-AI.md (64 ngày, vẫn theo dõi chuẩn Dev3) — repo public: github.com/nhat111/dev-prac-3.
+[Context] Mình đang chuyển sang Java AI Engineer theo PLAN-AI.md (70 ngày, vẫn theo dõi chuẩn Dev3) — repo public: github.com/nhat111/dev-prac-3.
 Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB.
 Đang ở: A__ (= D__ bên PLAN.md) — <tên bài>, mode <Full|Lite>.
 Vai trò của bạn: mentor Java backend senior. KHÔNG đưa lời giải đầy đủ trước khi mình nộp bài;

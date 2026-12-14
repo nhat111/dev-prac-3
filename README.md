@@ -1,13 +1,13 @@
 # Java Backend → AI Engineer — Self-Study Workspace
 
-Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer** theo [`PLAN-AI.md`](PLAN-AI.md) (64 ngày), vẫn theo dõi chuẩn Dev3 trong [`PLAN.md`](PLAN.md). Mỗi ngày: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
+Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer** theo [`PLAN-AI.md`](PLAN-AI.md) (70 ngày), vẫn theo dõi chuẩn Dev3 trong [`PLAN.md`](PLAN.md). Mỗi ngày: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
 
 ## Cấu trúc
 
 ### Plan & cách học
 | Đường dẫn | Nội dung |
 |-----------|----------|
-| [`PLAN-AI.md`](PLAN-AI.md) | ⭐ **Plan đang theo:** Java AI Engineer, 64 ngày (A1–A64) |
+| [`PLAN-AI.md`](PLAN-AI.md) | ⭐ **Plan đang theo:** Java AI Engineer, 70 ngày (A1–A70) |
 | [`PLAN.md`](PLAN.md) | Plan Dev3 47 ngày — giữ để theo dõi (Full / Lite / ⏸) |
 | [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) | Cách nộp bài để được review & phản biện |
 | [`PROMPTS.md`](PROMPTS.md) | Mẫu tin nhắn khi học/review với Claude (gói Free) |
