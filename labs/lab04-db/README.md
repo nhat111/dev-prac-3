@@ -5,12 +5,12 @@ cd labs/lab04-db && docker compose up -d          # chờ seed xong: docker logs
 docker exec -it ftjava-mysql-lab04 mysql -uroot -proot shop
 ```
 
-## Phần 1 — Query optimization (`sql/03-slow-queries.sql`)
+## Phần 1 — Query optimization ([`sql/03-slow-queries.sql`](sql/03-slow-queries.sql))
 - Index/rewrite của bạn để trong `sql/10-my-indexes.sql`.
 - `answers.md`: mỗi query ghi **EXPLAIN ANALYZE trước/sau, thời gian, lý do chọn index (thứ tự cột!)**.
 - Ràng buộc: tổng số index thêm vào bảng `orders` ≤ 3 → buộc bạn thiết kế index phục vụ nhiều query (trade-off write cost).
 
-## Phần 2 — Deadlock (`sql/04-deadlock-scenarios.sql`)
+## Phần 2 — Deadlock ([`sql/04-deadlock-scenarios.sql`](sql/04-deadlock-scenarios.sql))
 - Tái hiện A, B, C. Với mỗi cái: dán đoạn `LATEST DETECTED DEADLOCK`, giải thích lock nào giữ/lock nào chờ, và **fix ở tầng ứng dụng** (thứ tự lock theo id, `INSERT ... ON DUPLICATE KEY`, unique constraint, đổi isolation, retry khi deadlock...).
 - Scenario B: vì sao 2 `FOR UPDATE` không chặn nhau?
 

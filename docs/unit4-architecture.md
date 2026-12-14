@@ -10,7 +10,7 @@
 
 **Tài liệu:** System Design Interview (Alex Xu) vol.1 ch.1–4; Designing Data-Intensive Applications ch.1,5,9.
 
-## Day 14 — Lab: `labs/lab07-system-design`
+## Day 14 — Lab: [`labs/lab07-system-design`](../labs/lab07-system-design/)
 
 ## Day 15 — Microservices & Distributed Systems
 1. Khi nào **không** nên microservices? Modular monolith là gì?
@@ -22,6 +22,6 @@
 7. Eventual consistency: UX xử lý thế nào (trạng thái PENDING), đọc-sau-ghi.
 8. Idempotency & ordering của message; at-least-once vs exactly-once (thực tế là effectively-once).
 
-**Tài liệu:** microservices.io (Chris Richardson) — Saga, Outbox; Building Microservices 2nd (Newman).
+**Tài liệu:** microservices.io (Chris Richardson) — [Saga](https://microservices.io/patterns/data/saga.html), [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html); Building Microservices 2nd (Newman).
 
-## Day 16 — Lab: `labs/lab08-microservices` + Quiz `quizzes/unit4.md`
+## Day 16 — Lab: [`labs/lab08-microservices`](../labs/lab08-microservices/) + Quiz [`quizzes/unit4.md`](../quizzes/unit4.md)

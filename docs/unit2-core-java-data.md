@@ -10,9 +10,9 @@
 7. Deadlock: 4 điều kiện Coffman. Phòng: lock ordering, `tryLock` với timeout. Phát hiện: `jstack`, `ThreadMXBean.findDeadlockedThreads()`.
 8. `ConcurrentHashMap.computeIfAbsent` có thể gây vấn đề gì nếu function chậm/đệ quy?
 
-**Tài liệu:** Java Concurrency in Practice ch.2,3,5,8,10; JEP 444; JEP 491.
+**Tài liệu:** Java Concurrency in Practice ch.2,3,5,8,10; [JEP 444](https://openjdk.org/jeps/444); [JEP 491](https://openjdk.org/jeps/491).
 
-## Day 6 — Lab: `labs/lab03-concurrency`
+## Day 6 — Lab: [`labs/lab03-concurrency`](../labs/lab03-concurrency/)
 
 ## Day 7 — Database Design & Optimization (MySQL InnoDB)
 1. B+Tree, clustered index (PK) vs secondary index; vì sao secondary index lưu PK → chọn PK UUID ngẫu nhiên ảnh hưởng gì?
@@ -25,6 +25,6 @@
 8. Root cause deadlock phổ biến: thứ tự update khác nhau, gap lock + insert, FK, index thiếu → lock nhiều row. Đọc `SHOW ENGINE INNODB STATUS`.
 9. Optimistic (`@Version`) vs pessimistic lock — chọn khi nào?
 
-**Tài liệu:** *Use The Index, Luke!* (use-the-index-luke.com); MySQL Reference Manual 17.7 InnoDB Locking; High Performance MySQL 4th.
+**Tài liệu:** [*Use The Index, Luke!*](https://use-the-index-luke.com/); [MySQL Reference Manual — InnoDB Locking](https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html); High Performance MySQL 4th.
 
-## Day 8 — Lab: `labs/lab04-db` + Quiz `quizzes/unit2.md`
+## Day 8 — Lab: [`labs/lab04-db`](../labs/lab04-db/) + Quiz [`quizzes/unit2.md`](../quizzes/unit2.md)

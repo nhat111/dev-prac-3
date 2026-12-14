@@ -1,7 +1,7 @@
 # PROMPTS — mẫu tin nhắn khi học với Claude (gói Free, không đọc được repo)
 
 Nguyên tắc: **mỗi chat = 1 việc**, luôn dán **Context** trước, chỉ gửi đúng phần cần, gom câu hỏi vào 1 tin để tiết kiệm lượt.
-Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Must-fix ghi vào Tracking của `PLAN-AI.md` (và cập nhật Status bên `PLAN.md`) và `SUBMISSION.md`.
+Repo là bộ nhớ: Claude không nhớ chat cũ → tiến độ, điểm, Must-fix ghi vào Tracking của [`PLAN-AI.md`](PLAN-AI.md) (và cập nhật Status bên [`PLAN.md`](PLAN.md)) và `SUBMISSION.md`.
 
 ---
 
@@ -67,7 +67,7 @@ Review bài D__ theo khung trong REVIEW_WORKFLOW.md:
 (Nếu có nhiều phần: "Đây là phần 1/N, đợi đủ rồi mới review.")
 <dán review-pack.md>
 ```
-Sau review: ghi điểm + Must-fix vào Tracking của `PLAN-AI.md`, đổi Status ngày D bên `PLAN.md` (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
+Sau review: ghi điểm + Must-fix vào Tracking của [`PLAN-AI.md`](PLAN-AI.md), đổi Status ngày D bên [`PLAN.md`](PLAN.md) (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
 
 ## 5. Bảo vệ bài (trả lời phản biện)
 ```

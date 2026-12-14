@@ -8,4 +8,4 @@
 5. Security: prompt injection (input user lẫn vào instruction), data leakage, không cho LLM quyết định hành động nguy hiểm mà không có kiểm tra; secret quản lý qua env/Secrets Manager.
 6. Thư viện Java: SDK chính thức của provider, Spring AI, LangChain4j — trade-off.
 
-## Day 26–27 — Lab: `labs/lab13-ai-integration` + Final review (`submissions/final-review.md`)
+## Day 26–27 — Lab: [`labs/lab13-ai-integration`](../labs/lab13-ai-integration/) + Final review (`submissions/final-review.md`)

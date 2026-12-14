@@ -11,7 +11,7 @@ App có **4 endpoint, 4 loại bug hiệu năng khác nhau**. Coi app là hộp 
 - JFR: `jcmd <pid> JFR.start duration=60s filename=rec.jfr` → JDK Mission Control
 - `/actuator/metrics/http.server.requests`, log SQL (`spring.jpa.show-sql=true` hoặc datasource-proxy)
 
-## Deliverable: `incident-report.md` (dùng `templates/INCIDENT_REPORT.md`), 1 mục cho mỗi bug
+## Deliverable: `incident-report.md` (dùng [`templates/INCIDENT_REPORT.md`](../../templates/INCIDENT_REPORT.md)), 1 mục cho mỗi bug
 - Triệu chứng đo được (p50/p95/p99, throughput, CPU, heap) **trước fix**
 - Công cụ & bằng chứng (đoạn thread dump, dominator tree, số query, flame graph)
 - Root cause → fix → số đo **sau fix**

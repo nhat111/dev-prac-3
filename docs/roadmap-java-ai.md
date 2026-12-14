@@ -1,6 +1,6 @@
 # Roadmap: Java Backend → Java AI Engineer
 
-> Lịch theo ngày của roadmap này nằm trong **`PLAN-AI.md`**: GĐ1 = Phase 2 (A35–A44), GĐ2 = Phase 3 (A45–A54), GĐ3 = Phase 4 (A55–A64). Mục 3 dưới đây là phần mô tả chi tiết.
+> Lịch theo ngày của roadmap này nằm trong **[`PLAN-AI.md`](../PLAN-AI.md)**: GĐ1 = Phase 2 (A35–A44), GĐ2 = Phase 3 (A45–A54), GĐ3 = Phase 4 (A55–A64). Mục 3 dưới đây là phần mô tả chi tiết.
 
 > Mảng này thay đổi rất nhanh: tên thư viện, API, model đổi theo quý. Roadmap tập trung vào **kỹ năng nền ít lỗi thời**; version cụ thể luôn kiểm tra lại tài liệu chính thức lúc bắt đầu học.
 
@@ -55,12 +55,12 @@
 - Ưu tiên thứ tự: portfolio > kinh nghiệm OJT có AI > chứng chỉ.
 
 ## 6. Nguồn học (ưu tiên tài liệu gốc)
-- Tài liệu chính thức: Spring AI reference, LangChain4j docs, Model Context Protocol spec & Java SDK, tài liệu API của provider bạn dùng, AWS Bedrock docs.
-- OWASP Top 10 for LLM Applications; OWASP API Security Top 10.
+- Tài liệu chính thức: [Spring AI reference](https://docs.spring.io/spring-ai/reference/), [LangChain4j docs](https://docs.langchain4j.dev/), [Model Context Protocol](https://modelcontextprotocol.io/) (spec & Java SDK), tài liệu API của provider bạn dùng, [AWS Bedrock docs](https://docs.aws.amazon.com/bedrock/).
+- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/); [OWASP API Security Top 10](https://owasp.org/API-Security/editions/2023/en/0x11-t10/).
 - Sách: *AI Engineering* (Chip Huyen) — đọc phần evaluation & production; *Designing Data-Intensive Applications* vẫn là nền.
 - Theo dõi changelog của Spring AI / LangChain4j mỗi tháng — đây là nơi API thay đổi nhanh nhất.
 
 ## 7. Cách học với Claude cho track này
-Dùng `PROMPTS.md` như cũ; thêm 2 mẫu hay dùng:
+Dùng [`PROMPTS.md`](../PROMPTS.md) như cũ; thêm 2 mẫu hay dùng:
 - *"Mình định thiết kế <tính năng AI>. Đóng vai reviewer bảo mật: liệt kê cách tấn công, xếp theo rủi ro."*
 - *"Đây là bảng eval trước/sau. Kết luận của mình là <…>. Phản biện: số liệu có đủ để kết luận chưa, thiếu gì?"*

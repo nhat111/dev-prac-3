@@ -1,7 +1,7 @@
 # Lab 05 — API Security cho order-service (plan D20–D21, ~2 × 180')
 
 > Bổ sung ngoài syllabus (syllabus chỉ có "Security basics" ở Day 9). Lý do: order-service đến cuối khoá vẫn **không có auth** — lỗ hổng lớn nhất khi phỏng vấn Dev3, và là nền cho bài tool calling ở Lab 13.
-> Code làm trong `labs/order-service` (branch `d20-security`). Lý thuyết: `docs/unit3-application-layer.md` mục **Security deep-dive**.
+> Code làm trong [`labs/order-service`](../order-service/) (branch `d20-security`). Lý thuyết: [`docs/unit3-application-layer.md`](../../docs/unit3-application-layer.md) mục **Security deep-dive**.
 
 ## Bối cảnh
 3 role: `CUSTOMER` (chỉ thấy đơn của mình), `STAFF` (xem mọi đơn, đổi trạng thái), `ADMIN` (quản lý sản phẩm).

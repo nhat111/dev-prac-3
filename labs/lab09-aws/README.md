@@ -45,7 +45,7 @@ AWS Free Tier đủ cho bài nhỏ (SQS/Lambda có hạn mức free) nhưng **c�
    - Consumer xử lý lâu hơn visibility timeout → tái hiện duplicate, rồi fix bằng `ChangeMessageVisibility` (heartbeat).
 4. **FIFO**: gửi 5 lệnh cùng `MessageGroupId=customer-1` → chứng minh thứ tự; thử deduplication id trùng.
 5. **Lambda** (Java 21): trigger khi upload file vào `invoices` → log metadata. Bonus: Lambda consume SQS với `ReportBatchItemFailures`.
-6. **IAM** (`iam/`, review trên giấy vì không được enforce):
+6. **IAM** ([`iam/`](iam/), review trên giấy vì không được enforce):
    - `consumer-policy.json`: chỉ `sqs:ReceiveMessage/DeleteMessage/ChangeMessageVisibility/GetQueueAttributes` trên **đúng ARN** queue.
    - `ecs-task-role.json` + `trust-policy.json` (principal `ecs-tasks.amazonaws.com`); giải thích task role vs execution role.
    - `cross-account-assume-role.md`: account A assume role ở account B — trust policy, `sts:ExternalId`, policy phía caller.

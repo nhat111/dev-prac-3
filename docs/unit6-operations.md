@@ -7,7 +7,7 @@
 4. Deploy strategy: rolling, blue-green, canary; DB migration tương thích ngược (expand/contract) với Flyway.
 5. Logging: level dùng thế nào, structured JSON log, correlation/trace id (MDC), không log PII/secret, log vs metric vs trace (3 pillars).
 
-## Day 22 — Lab: `labs/lab11-devops`
+## Day 22 — Lab: [`labs/lab11-devops`](../labs/lab11-devops/)
 
 ## Day 23 — Performance & Monitoring
 1. Thread dump: `jstack`, `jcmd <pid> Thread.print`; trạng thái RUNNABLE/BLOCKED/WAITING/TIMED_WAITING; tìm lock contention, pool cạn.
@@ -16,6 +16,6 @@
 4. Latency: p50/p95/p99, tail latency, coordinated omission; USE method (Utilization, Saturation, Errors) & RED method (Rate, Errors, Duration).
 5. Công cụ: Actuator + Micrometer + Prometheus/Grafana, JFR + JMC, async-profiler (flame graph), `EXPLAIN`, HikariCP metrics.
 
-**Tài liệu:** Brendan Gregg — USE method; Java Performance 2nd (Oaks).
+**Tài liệu:** Brendan Gregg — [USE method](https://www.brendangregg.com/usemethod.html); Java Performance 2nd (Oaks).
 
-## Day 24 — Lab: `labs/lab12-perf-playground` + Quiz `quizzes/unit6.md`
+## Day 24 — Lab: [`labs/lab12-perf-playground`](../labs/lab12-perf-playground/) + Quiz [`quizzes/unit6.md`](../quizzes/unit6.md)

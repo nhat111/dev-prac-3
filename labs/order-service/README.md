@@ -27,6 +27,6 @@ Trước khi code: viết trong SUBMISSION ≥8 vấn đề của `ProductContro
 - Test concurrency: 10 thread mua món còn 1 → đúng 1 order thành công.
 - JaCoCo report; coverage service ≥80%.
 
-## Day 18/20 — AWS & Resilience → xem `lab09-aws`, `lab10-resilience`
-## Day 22 — DevOps → xem `lab11-devops`
-## Day 26–27 — AI → xem `lab13-ai-integration`
+## Day 18/20 — AWS & Resilience → xem [`lab09-aws`](../lab09-aws/), [`lab10-resilience`](../lab10-resilience/)
+## Day 22 — DevOps → xem [`lab11-devops`](../lab11-devops/)
+## Day 26–27 — AI → xem [`lab13-ai-integration`](../lab13-ai-integration/)

@@ -1,17 +1,17 @@
 # PLAN-AI — Trục chính: Java Backend → Java AI Engineer (64 ngày)
 
-> **Đây là plan đang theo.** `PLAN.md` (Dev3, 47 ngày) được giữ nguyên để **theo dõi**: mỗi ngày D ở đó được đánh dấu Full / Lite / ⏸ Defer theo plan này, phần ⏸ làm bù sau nếu vẫn đi đánh giá Dev3.
-> **Đánh số:** ngày `A1…A64`. Branch: `a09-spring-api`; nhắn review: "review A09". Cột **← D** trỏ về ngày tương ứng trong `PLAN.md` (README lab/DoD/tiêu chí lấy ở đó).
-> **Nhịp:** 5 ngày/tuần → ~13 tuần. Quy tắc giữ nguyên: tự làm trước, nộp `SUBMISSION.md`, review theo `PROMPTS.md`.
+> **Đây là plan đang theo.** [`PLAN.md`](PLAN.md) (Dev3, 47 ngày) được giữ nguyên để **theo dõi**: mỗi ngày D ở đó được đánh dấu Full / Lite / ⏸ Defer theo plan này, phần ⏸ làm bù sau nếu vẫn đi đánh giá Dev3.
+> **Đánh số:** ngày `A1…A64`. Branch: `a09-spring-api`; nhắn review: "review A09". Cột **← D** trỏ về ngày tương ứng trong [`PLAN.md`](PLAN.md) (README lab/DoD/tiêu chí lấy ở đó).
+> **Nhịp:** 5 ngày/tuần → ~13 tuần. Quy tắc giữ nguyên: tự làm trước, nộp `SUBMISSION.md`, review theo [`PROMPTS.md`](PROMPTS.md).
 
 ## Vì sao cắt như vậy
 Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời gọi LLM trong production cần mỗi ngày: async/timeout/concurrency, Spring + test, **security** (agent & tool), cache/rate limit, queue + retry + idempotency, Docker/CI. **Lite** phần cần hiểu nhưng ít dùng trực tiếp (refactor sâu, MySQL deadlock, microservices split, AWS rộng, perf debugging). **Defer** phần thuần Dev3.
 
 | Ký hiệu | Nghĩa |
 |---|---|
-| **Full** | Làm đủ theo `PLAN.md` |
+| **Full** | Làm đủ theo [`PLAN.md`](PLAN.md) |
 | **Lite** | Đọc lý thuyết + làm subset lab ghi trong bảng; quiz gộp vào A26 |
-| ⏸ **Defer** | Chưa làm; ghi ⏸ ở Tracking `PLAN.md`, làm bù sau |
+| ⏸ **Defer** | Chưa làm; ghi ⏸ ở Tracking [`PLAN.md`](PLAN.md), làm bù sau |
 
 ---
 
@@ -30,8 +30,8 @@ Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời g�
 | 10 | D15 | Full | order-service API phần 2 | |
 | 11 | D16+D17 | Full | Testing theory + unit/WebMvc test | Test là cách duy nhất kiểm soát code gọi LLM |
 | 12 | D18 | Full | Testcontainers, e2e, JaCoCo | |
-| 13 | D20 | Full | `lab05-security` phần 1 | Tool/agent chạy dưới quyền user |
-| 14 | D21 | Full | `lab05-security` phần 2 | |
+| 13 | D20 | Full | [`lab05-security`](labs/lab05-security/) phần 1 | Tool/agent chạy dưới quyền user |
+| 14 | D21 | Full | [`lab05-security`](labs/lab05-security/) phần 2 | |
 | 15 | D22 | Full | System design: cache, rate limit, LB | LLM gateway cần đúng những thứ này |
 | 16 | D23 | Lite | `lab07` **đề biến thể AI** (xem README lab07) | Thiết kế AI support platform thay flash sale |
 | 17 | D24 | Lite | Microservices/Saga/Outbox — chỉ lý thuyết | `lab08` ⏸ |
@@ -57,7 +57,7 @@ Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời g�
 | 33 | D45 | Bonus: tool calling có kiểm quyền + streaming SSE |
 | 34 | D46+D47 | Checkpoint: `final-review.md` (bản AI) + mock interview **AI backend** |
 
-## Phase 2 — Framework & RAG nâng cao (A35–A44) — `docs/roadmap-java-ai.md` GĐ1
+## Phase 2 — Framework & RAG nâng cao (A35–A44) — [`docs/roadmap-java-ai.md`](docs/roadmap-java-ai.md) GĐ1
 | A | Nội dung |
 |---|----------|
 | 35 | Viết lại LlmClient bằng **Spring AI** (branch riêng) |
@@ -100,7 +100,7 @@ Java AI Engineer = **backend vững + LLM**. Giữ **Full** những gì lời g�
 | 64 | Mock interview vị trí **Java AI Engineer** + cập nhật CV |
 
 ## Sau A64
-- Làm bù ⏸ trong `PLAN.md` nếu vẫn đi đánh giá Dev3 (ưu tiên: `lab08`, `lab04` phần còn lại, `lab12` bug 3–4).
+- Làm bù ⏸ trong [`PLAN.md`](PLAN.md) nếu vẫn đi đánh giá Dev3 (ưu tiên: `lab08`, `lab04` phần còn lại, `lab12` bug 3–4).
 - Apply vị trí AI backend; mỗi 2 tuần 1 mock interview.
 
 ---

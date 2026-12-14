@@ -9,7 +9,7 @@
 6. **Lambda**: cold start (SnapStart cho Java), concurrency, timeout, SQS event source mapping + partial batch failure.
 7. **IAM**: user/role/policy, identity-based vs resource-based policy, `sts:AssumeRole` + trust policy, least privilege, evaluation logic (explicit deny thắng).
 
-## Day 18 — Lab: `labs/lab09-aws`
+## Day 18 — Lab: [`labs/lab09-aws`](../labs/lab09-aws/)
 
 ## Day 19 — Resilience & Messaging
 1. Retry: lỗi nào retry được (transient vs permanent), exponential backoff + **jitter**, retry budget, retry ở tầng nào (tránh retry chồng tầng → amplification).
@@ -19,6 +19,6 @@
 5. Idempotency: idempotency key (API) và idempotent consumer (message); lưu processed-id cùng transaction với business change; TTL.
 6. Poison message, ordering, dedup.
 
-**Tài liệu:** AWS Builders' Library — *Timeouts, retries and backoff with jitter*; *Making retries safe with idempotent APIs*; Release It! 2nd (Nygard).
+**Tài liệu:** AWS Builders' Library — [*Timeouts, retries and backoff with jitter*](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/); [*Making retries safe with idempotent APIs*](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/); Release It! 2nd (Nygard).
 
-## Day 20 — Lab: `labs/lab10-resilience` + Quiz `quizzes/unit5.md`
+## Day 20 — Lab: [`labs/lab10-resilience`](../labs/lab10-resilience/) + Quiz [`quizzes/unit5.md`](../quizzes/unit5.md)

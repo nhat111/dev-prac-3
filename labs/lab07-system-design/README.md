@@ -1,7 +1,7 @@
 # Lab 07 — Scalable Order System Design (Day 14, ~180')
 
 ## Đề bài
-E-commerce flash sale. Viết `design.md` (đã copy template) + ≥2 ADR trong `adr/`.
+E-commerce flash sale. Viết [`design.md`](design.md) (đã copy template) + ≥2 ADR trong `adr/`.
 - 5M user đăng ký, 500k DAU; ngày thường 200 order/phút; **flash sale 20:00: 50k user cùng vào trong 2 phút**, 1000 sản phẩm giảm giá, mỗi sản phẩm 100 cái.
 - Yêu cầu: **không oversell**; trang sản phẩm p99 < 200ms; đặt hàng p99 < 1s; thanh toán qua cổng ngoài (chậm, đôi khi lỗi); chịu được mất 1 AZ.
 - Ngân sách: team 5 dev, AWS.
@@ -19,8 +19,8 @@ E-commerce flash sale. Viết `design.md` (đã copy template) + ≥2 ADR trong 
 
 ---
 
-## 🔀 Đề biến thể AI (dùng cho `PLAN-AI.md` A16)
-Thiết kế **AI Support Platform** cho shop trên (dùng cùng template `design.md`, ≥2 ADR):
+## 🔀 Đề biến thể AI (dùng cho [`PLAN-AI.md`](../../PLAN-AI.md) A16)
+Thiết kế **AI Support Platform** cho shop trên (dùng cùng template [`design.md`](design.md), ≥2 ADR):
 - 500k DAU; ~20k ghi chú/khiếu nại mỗi ngày, peak sau flash sale gấp 10×. Mỗi note: phân loại + tóm tắt + gợi ý câu trả lời có trích dẫn chính sách (RAG).
 - LLM: model local (~1–2 request song song/GPU) **và** 1 provider cloud có rate limit theo token/phút, giá theo token, đôi khi lỗi 429/5xx, p99 ~20s.
 - Yêu cầu: không mất note; CSKH thấy kết quả < 2 phút ở p95 ngày thường; chi phí cloud ≤ $X/ngày (tự đặt X và tính); không gửi PII ra ngoài.

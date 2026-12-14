@@ -2,9 +2,9 @@
 
 1. **Branch theo ngày plan đang theo (cột A trong PLAN-AI.md):** `git checkout -b a09-spring-api` (từ `main`). Bài Lite: ghi rõ phần đã làm/bỏ trong SUBMISSION.
 2. **Commit nhỏ, message rõ** (`refactor: extract DiscountPolicy from OrderProcessor`). Reviewer đọc lịch sử commit để đánh giá *quá trình*, không chỉ kết quả.
-3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ `templates/SUBMISSION.md`). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
+3. **Điền `SUBMISSION.md`** trong thư mục lab (copy từ [`templates/SUBMISSION.md`](templates/SUBMISSION.md)). Phần quan trọng nhất là **"Trade-off & chỗ chưa chắc"**.
 4. **Chạy `mvn verify`** (hoặc lệnh của lab) — bài nộp đỏ build sẽ bị trả lại.
-5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong `PROMPTS.md`** (hoặc nhắn "review A09" nếu Claude đọc được repo).
+5. Chạy `.\tools\review-pack.ps1 -Lab <thư mục lab> -RunTests` rồi dán vào chat theo mẫu **mục 4 trong [`PROMPTS.md`](PROMPTS.md)** (hoặc nhắn "review A09" nếu Claude đọc được repo).
 
 ## Claude sẽ review theo khung
 | Tiêu chí | Trọng số |

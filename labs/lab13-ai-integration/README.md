@@ -54,7 +54,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 - Tắt Ollama → API vẫn 202, note `needsHumanReview`, CB mở.
 
 **Must-3 — Evaluation (D43)** ⭐ phần quan trọng nhất để "nói có số" khi phỏng vấn
-- Hoàn thiện `eval/notes.jsonl` lên **≥30 note tự gán nhãn** (đã có format + 5 dòng mẫu). Bắt buộc có: tiếng Việt không dấu, trộn Anh–Việt, note mơ hồ (2 category), note rất dài, ≥3 note chứa injection.
+- Hoàn thiện [`eval/notes.jsonl`](eval/notes.jsonl) lên **≥30 note tự gán nhãn** (đã có format + 5 dòng mẫu). Bắt buộc có: tiếng Việt không dấu, trộn Anh–Việt, note mơ hồ (2 category), note rất dài, ≥3 note chứa injection.
 - Viết eval runner (test `@Tag("eval")` hoặc `main`) in bảng:
   | prompt | model | JSON hợp lệ % | category đúng % | urgency đúng % | p50/p95 latency | fallback % |
 - Chạy tối thiểu: `v1` vs `v2` (prompt cải tiến) × `qwen2.5:3b` vs `qwen2.5:7b`. Lưu kết quả `eval/results.md`. Kết luận chọn tổ hợp nào và **vì sao** (chất lượng vs latency).
@@ -65,7 +65,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 
 ## 🟡 SHOULD (D44)
 **Should-1 — RAG nhỏ**
-- Viết ~10 đoạn chính sách giả trong `rag-docs/` (đổi trả, phí ship, hoàn tiền, bảo hành...).
+- Viết ~10 đoạn chính sách giả trong [`rag-docs/`](rag-docs/) (đổi trả, phí ship, hoàn tiền, bảo hành...).
 - Embed bằng `nomic-embed-text` → lưu pgvector (bảng `policy_chunks(id, content, embedding vector(768))`).
 - Tính năng "gợi ý câu trả lời cho CSKH": top-k chunk → prompt → trả lời **có trích dẫn id chunk**.
 - Ngưỡng similarity: không có chunk đủ liên quan → trả "không đủ thông tin", không bịa. Thêm 5 câu hỏi vào eval để đo tỉ lệ bịa.
@@ -74,7 +74,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 - Cache theo hash nội dung đã mask PII; giới hạn độ dài note (cắt / từ chối) — giải thích lựa chọn.
 
 ## 🟢 BONUS (D45)
-- **Tool calling** (`qwen2.5:7b`): model gọi `getOrderStatus(orderId)`. Backend **phải kiểm quyền** bằng chính rule ownership của `lab05-security` (tool chạy với quyền của user gửi note, không phải quyền "hệ thống") — note của khách A đòi xem đơn của khách B → chặn. Viết test cho case này.
+- **Tool calling** (`qwen2.5:7b`): model gọi `getOrderStatus(orderId)`. Backend **phải kiểm quyền** bằng chính rule ownership của [`lab05-security`](../lab05-security/) (tool chạy với quyền của user gửi note, không phải quyền "hệ thống") — note của khách A đòi xem đơn của khách B → chặn. Viết test cho case này.
 - **Streaming SSE** câu trả lời gợi ý; xử lý client ngắt giữa chừng (huỷ request tới Ollama).
 
 ## Test bắt buộc (dùng `FakeLlmClient` → CI không cần Ollama)
@@ -86,4 +86,4 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 - Tự chấm LO1–LO11 (1–5) + bằng chứng (link commit/file).
 - 3 điểm mạnh, 3 điểm yếu nhất, kế hoạch bù trong OJT.
 - Kiến trúc cuối cùng của order-service (diagram) + 3 quyết định sẽ làm khác nếu làm lại.
-- `quizzes/unit7.md`.
+- [`quizzes/unit7.md`](../../quizzes/unit7.md).
