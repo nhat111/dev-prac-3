@@ -1,0 +1,12 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: ftjava-mysql-lab04
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: shop
+    ports: ["3307:3306"]
+    command: ["--innodb-print-all-deadlocks=ON", "--cte-max-recursion-depth=1000000"]
+    volumes:
+      - ./sql/01-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./sql/02-seed.sql:/docker-entrypoint-initdb.d/02-seed.sql
