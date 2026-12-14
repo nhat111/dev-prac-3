@@ -1,6 +1,6 @@
-# FT_Java — Dev2 → Dev3 Self-Study Workspace
+# Java Backend → AI Engineer — Self-Study Workspace
 
-Workspace tự học theo syllabus **FT_Java v3 (2026-08-03)**. Mục tiêu chính: **chuyển sang Java AI Engineer** theo `PLAN-AI.md` (64 ngày), vẫn theo dõi chuẩn Dev3 trong `PLAN.md`. Mỗi lab nộp cho Claude review & phản biện.
+Workspace tự học Java backend dựa trên syllabus trong `docs/syllabus/`. Mục tiêu chính: **chuyển sang Java AI Engineer** theo `PLAN-AI.md` (64 ngày), vẫn theo dõi chuẩn Dev3 trong `PLAN.md`. Mỗi lab nộp cho Claude review & phản biện.
 
 ## Cấu trúc
 
