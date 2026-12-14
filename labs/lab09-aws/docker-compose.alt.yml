@@ -1,0 +1,13 @@
+# Fallback without LocalStack: SQS-compatible ElasticMQ + S3-compatible S3Mock (both open source, no account).
+# Pin image tags once you have it working (docker image ls) so the lab stays reproducible.
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native
+    container_name: ftjava-elasticmq
+    ports: ["9324:9324", "9325:9325"]   # 9324 = SQS API, 9325 = web UI
+  s3mock:
+    image: adobe/s3mock
+    container_name: ftjava-s3mock
+    environment:
+      COM_ADOBE_TESTING_S3MOCK_STORE_INITIAL_BUCKETS: invoices
+    ports: ["9090:9090"]

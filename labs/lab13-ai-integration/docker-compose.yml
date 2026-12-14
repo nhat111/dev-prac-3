@@ -1,0 +1,10 @@
+# Free local LLM. First run:  docker compose up -d && docker exec ftjava-ollama ollama pull qwen2.5:3b
+services:
+  ollama:
+    image: ollama/ollama
+    container_name: ftjava-ollama
+    ports: ["11434:11434"]
+    volumes:
+      - ollama-models:/root/.ollama
+volumes:
+  ollama-models:
