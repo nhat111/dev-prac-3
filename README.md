@@ -11,6 +11,7 @@ Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](
 | [`PLAN.md`](PLAN.md) | Plan Dev3 47 ngày — giữ để theo dõi (Full / Lite / ⏸) |
 | [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) | Cách nộp bài để được review & phản biện |
 | [`PROMPTS.md`](PROMPTS.md) | Mẫu tin nhắn khi học/review với Claude (gói Free) |
+| [`CHATGPT-GPT.md`](CHATGPT-GPT.md) | Prompt + cấu hình Custom GPT (mentor hỏi đáp/review trên ChatGPT) |
 | [`tools/review-pack.ps1`](tools/review-pack.ps1) | Gom diff + kết quả test thành file để dán vào chat (chỉ khi diff code dài) |
 | [`docs/syllabus/`](docs/syllabus/) | Syllabus gốc (CSV, đã bỏ thông tin người phụ trách) |
 | [`docs/roadmap-java-ai.md`](docs/roadmap-java-ai.md) | Định hướng Java AI Engineer |
