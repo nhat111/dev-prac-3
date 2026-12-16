@@ -6,7 +6,7 @@
 
 ## Nguyên tắc cắt
 - **Trục duy nhất:** `order-service` (Spring) → `lab13` (AI).
-- **Bỏ (học bù sau):** lab01, lab02, lab04, lab07, lab08, lab11, lab12; Phase 1.5–4 của PLAN-AI (hybrid search, rerank, agent nhiều bước, LLMOps, Python).
+- **Bỏ (học bù sau):** lab01, lab02, lab04, lab07, lab08 (chỉ giữ lý thuyết microservices ở S27), lab11, lab12; Phase 1.5–4 của PLAN-AI (hybrid search, rerank, agent nhiều bước, LLMOps, Python).
 - **Thay thế cho gọn:** lab09 (SQS/LocalStack) → `@Async` + bảng job trong DB; lab10 không làm riêng, Resilience4j áp thẳng vào lab13.
 - **Concurrency giữ 1 ngày** (CompletableFuture + timeout) vì gọi LLM bắt buộc cần.
 
@@ -61,12 +61,12 @@
 | S | ← D | Nội dung |
 |---|-----|----------|
 | 26 | D45 | Tool calling (`@Tool`) chạy dưới quyền user lấy từ JWT |
-| 27 | D45 | Streaming SSE hoặc buffer |
+| 27 | D24 | Microservices lý thuyết ([`docs/unit4-architecture.md`](docs/unit4-architecture.md) Day 15): khi nào **không** nên tách, modular monolith, sync vs async, Saga, Outbox, idempotency. Viết note: nếu tách `order-service` thì cắt ở đâu, luồng AI note đi qua service nào |
 | 28 | (A47) | Đọc khái niệm Agent/MCP (🎓 Academy *Introduction to MCP*), chỉ để hiểu, không code |
 | 29 | D46 | `submissions/final-review.md` bản rút gọn + README demo |
 | 30 | D47 | Mock interview 60': Spring deep-dive + AI backend |
 
-> ⚠️ S13–S15 dễ trễ nhất (cài Ollama, model nhỏ trả JSON sai). Trễ thì lấy S20/S27 làm buffer, **không cắt eval (S18–S19)**: đó là phần có số liệu để kể khi phỏng vấn.
+> ⚠️ S13–S15 dễ trễ nhất (cài Ollama, model nhỏ trả JSON sai). Trễ thì lấy S20 làm buffer, **không cắt eval (S18–S19)**: đó là phần có số liệu để kể khi phỏng vấn.
 
 ---
 
@@ -75,8 +75,10 @@
 2. `lab11` Docker, compose, CI, structured logging — A23–A24
 3. `lab07` system design (đề biến thể AI) + cache/rate limit — A15–A16
 4. `lab10` đầy đủ — A21–A22
-5. Phase 2–4 của [`PLAN-AI.md`](PLAN-AI.md): RAG nâng cao, agent/MCP, AI security, LLMOps
-6. Phần ⏸ còn lại trong [`PLAN.md`](PLAN.md) nếu vẫn đi đánh giá Dev3
+5. [`lab08-microservices`](labs/lab08-microservices/) (tách `order-service` thành 2 service, áp Saga/Outbox từ S27) — 2–3 ngày
+6. Streaming SSE (bỏ ở S27)
+7. Phase 2–4 của [`PLAN-AI.md`](PLAN-AI.md): RAG nâng cao, agent/MCP, AI security, LLMOps
+8. Phần ⏸ còn lại trong [`PLAN.md`](PLAN.md) nếu vẫn đi đánh giá Dev3
 
 ---
 
