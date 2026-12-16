@@ -1,6 +1,8 @@
 # PLAN-AI — Trục chính: Java Backend → Java AI Engineer (70 ngày)
 
-> **Đây là plan đang theo.** [`PLAN.md`](PLAN.md) (Dev3, 47 ngày) được giữ nguyên để **theo dõi**: mỗi ngày D ở đó được đánh dấu Full / Lite / ⏸ Defer theo plan này, phần ⏸ làm bù sau nếu vẫn đi đánh giá Dev3.
+> ⏸ **Tạm dừng — đang theo bản rút gọn [`PLAN-30.md`](PLAN-30.md); quay lại đây để học bù sau S30.**
+>
+> Plan đầy đủ. [`PLAN.md`](PLAN.md) (Dev3, 47 ngày) được giữ nguyên để **theo dõi**: mỗi ngày D ở đó được đánh dấu Full / Lite / ⏸ Defer theo plan này, phần ⏸ làm bù sau nếu vẫn đi đánh giá Dev3.
 > **Đánh số:** ngày `A1…A70`; commit message bắt đầu bằng `a09: ...`. Cột **← D** trỏ về ngày tương ứng trong [`PLAN.md`](PLAN.md) (README lab/DoD/tiêu chí lấy ở đó).
 > **Nhịp:** 5 ngày/tuần → 14 tuần. Mỗi ngày 3 bước: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
 

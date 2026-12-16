@@ -1,13 +1,14 @@
 # Java Backend → AI Engineer — Self-Study Workspace
 
-Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer** theo [`PLAN-AI.md`](PLAN-AI.md) (70 ngày), vẫn theo dõi chuẩn Dev3 trong [`PLAN.md`](PLAN.md). Mỗi ngày: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
+Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](docs/syllabus/). Mục tiêu chính: **chuyển sang Java AI Engineer**. Đang theo bản rút gọn [`PLAN-30.md`](PLAN-30.md) (30 ngày, Spring + AI cơ bản); [`PLAN-AI.md`](PLAN-AI.md) (70 ngày) và [`PLAN.md`](PLAN.md) (Dev3) giữ để học bù. Mỗi ngày: học → tự làm → review ([`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md)).
 
 ## Cấu trúc
 
 ### Plan & cách học
 | Đường dẫn | Nội dung |
 |-----------|----------|
-| [`PLAN-AI.md`](PLAN-AI.md) | ⭐ **Plan đang theo:** Java AI Engineer, 70 ngày (A1–A70) |
+| [`PLAN-30.md`](PLAN-30.md) | ⭐ **Plan đang theo:** Spring + AI cơ bản, 30 ngày (S1–S30) |
+| [`PLAN-AI.md`](PLAN-AI.md) | Java AI Engineer đầy đủ, 70 ngày (A1–A70) — học bù sau S30 |
 | [`PLAN.md`](PLAN.md) | Plan Dev3 47 ngày — giữ để theo dõi (Full / Lite / ⏸) |
 | [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) | Cách nộp bài để được review & phản biện |
 | [`PROMPTS.md`](PROMPTS.md) | Mẫu tin nhắn khi học/review với Claude (gói Free) |
@@ -46,7 +47,7 @@ Template: [`SUBMISSION`](templates/SUBMISSION.md) · [`Design Doc`](templates/DE
 | [`lab12-perf-playground`](labs/lab12-perf-playground/) | Day 24 | A25 (Lite) | App có bug hiệu năng cố ý để debug |
 | [`lab13-ai-integration`](labs/lab13-ai-integration/) | Day 25–27 | A27–A34 | LLM local (Ollama), eval, RAG, tool calling |
 
-> Ghi chú: "Day N" = ngày theo syllabus gốc; "DN" = ngày theo [`PLAN.md`](PLAN.md) (Dev3); "AN" = ngày theo [`PLAN-AI.md`](PLAN-AI.md) (đang theo).
+> Ghi chú: "Day N" = ngày theo syllabus gốc; "DN" = ngày theo [`PLAN.md`](PLAN.md) (Dev3); "AN" = ngày theo [`PLAN-AI.md`](PLAN-AI.md); "SN" = ngày theo [`PLAN-30.md`](PLAN-30.md) (đang theo).
 
 ## Ý tưởng xuyên suốt
 Từ Day 10 trở đi **chỉ có 1 domain: Order System**. App `order-service` sẽ lớn dần: API → test → design scale → tách microservice → SQS → resilience → Docker/CI → AI. Giống dự án thật: quyết định sai ở Day 10 sẽ "đau" ở Day 16/20 — và đó chính là bài học.
@@ -61,5 +62,5 @@ Hướng dẫn cài từng bước (Windows): [`docs/SETUP.md`](docs/SETUP.md).
 mvn -q verify          # build toàn bộ module Java (lab01,02,03, order-service, lab12)
 ```
 
-Bắt đầu: đọc [`PLAN-AI.md`](PLAN-AI.md) → [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) → [`PROMPTS.md`](PROMPTS.md) → [`docs/unit1-foundation.md`](docs/unit1-foundation.md).
+Bắt đầu: đọc [`PLAN-30.md`](PLAN-30.md) → [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) → [`PROMPTS.md`](PROMPTS.md) → [`docs/unit3-application-layer.md`](docs/unit3-application-layer.md) (S1 bắt đầu từ Spring).
 Sau khoá học: [`docs/roadmap-java-ai.md`](docs/roadmap-java-ai.md) — định hướng Java AI Engineer.
