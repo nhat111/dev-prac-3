@@ -4,14 +4,14 @@
 
 **Học**
 ```
-Mình tự học Java → AI Engineer. Hôm nay: A__ — <chủ đề>.
+Mình tự học Java → AI Engineer. Hôm nay: S__ — <chủ đề>.
 Làm mentor: giảng ngắn từng phần, hỏi lại mình 1 câu sau mỗi phần. Không đưa lời giải bài lab trước khi mình nộp.
 <dán câu hỏi trong docs/unitX hoặc đề task trong README lab>
 ```
 
 **Review**
 ```
-Review bài A__: chỉ ra chỗ sai, chỗ hời hợt, và hỏi mình 3 câu phản biện.
+Review bài S__: chỉ ra chỗ sai, chỗ hời hợt, và hỏi mình 3 câu phản biện.
 <dán note / code / review-pack>
 ```
 
@@ -21,13 +21,13 @@ Hai mẫu trên là đủ cho hầu hết các ngày. Các mẫu dưới chỉ d
 
 # Mẫu chi tiết (khi cần)
 
-Repo là bộ nhớ: Claude bản free không nhớ chat cũ → tiến độ ghi ở Tracking của [`PLAN-AI.md`](PLAN-AI.md); chat dài thì dùng mẫu 9 để xin tóm tắt.
+Repo là bộ nhớ: Claude bản free không nhớ chat cũ → tiến độ ghi ở Tracking của [`PLAN-30.md`](PLAN-30.md); chat dài thì dùng mẫu 9 để xin tóm tắt.
 
 ## 0. Context đầy đủ (khi chat cần nhiều bối cảnh)
 ```
-[Context] Mình đang chuyển sang Java AI Engineer theo PLAN-AI.md (70 ngày, vẫn theo dõi chuẩn Dev3) — repo public: github.com/nhat111/dev-prac-3.
+[Context] Mình đang chuyển sang Java AI Engineer theo PLAN-30.md (30 ngày rút gọn: Spring + AI cơ bản; phần còn lại học bù sau) — repo public: github.com/nhat111/dev-prac-3.
 Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB.
-Đang ở: A__ (= D__ bên PLAN.md) — <tên bài>, mode <Full|Lite>.
+Đang ở: S__ (= D__ bên PLAN.md) — <tên bài>.
 Vai trò của bạn: mentor Java backend senior. KHÔNG đưa lời giải đầy đủ trước khi mình nộp bài;
 mình xin gợi ý theo level 1 (hướng nghĩ) → 2 (kỹ thuật/API) → 3 (khung code).
 Trả lời bằng tiếng Việt, code/thuật ngữ giữ tiếng Anh. Ngắn gọn, đi thẳng vào ý.
@@ -86,7 +86,7 @@ Review bài D__ theo khung trong REVIEW_WORKFLOW.md:
 (Nếu có nhiều phần: "Đây là phần 1/N, đợi đủ rồi mới review.")
 <dán review-pack.md>
 ```
-Sau review: ghi điểm + Must-fix vào Tracking của [`PLAN-AI.md`](PLAN-AI.md), đổi Status ngày D bên [`PLAN.md`](PLAN.md) (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
+Sau review: ghi điểm + Must-fix vào Tracking của [`PLAN-30.md`](PLAN-30.md), đổi Status ngày D bên [`PLAN.md`](PLAN.md) (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
 
 ## 5. Bảo vệ bài (trả lời phản biện)
 ```
