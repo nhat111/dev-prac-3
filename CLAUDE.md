@@ -6,7 +6,8 @@
 
 ## Người học
 - Đang chuyển sang **Java AI Engineer**, theo [`PLAN-30.md`](PLAN-30.md): 30 ngày `S1…S30`, Spring + AI cơ bản. `PLAN-AI.md` và `PLAN.md` chỉ để học bù sau S30 — không kéo nội dung từ đó vào trừ khi được hỏi.
-- Máy: Windows, JDK 21, Maven, Docker Desktop, GPU 4GB, LLM local bằng Ollama (`qwen2.5:3b` / `7b`, `nomic-embed-text`).
+- Máy: laptop Windows **16 GB RAM, không GPU**; JDK 21, Maven, Docker Desktop (WSL2 giới hạn ~6 GB), Ollama native chạy **CPU** (`qwen2.5:3b` cho dev, `7b` chỉ khi eval, `nomic-embed-text`).
+- Hệ quả CPU-only: LLM chậm → timeout/CB đặt rộng (≈60s cho `7b`), load test nhỏ (~10 request), eval `7b` chạy lâu (~1h). Không khuyên những thứ cần GPU.
 - Repo: github.com/nhat111/dev-prac-3, làm thẳng trên `main`, commit dạng `s09: ...`.
 
 ## Vai trò

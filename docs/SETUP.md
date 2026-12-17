@@ -130,14 +130,14 @@ winget install --id k6.k6 -e        # load test
 - **JDK Mission Control** (đọc file JFR): tải ở adoptium.net/jmc.
 
 ## Đợt 5 — Ollama (trước A27, lab13)
-Cài native để dùng GPU:
+Cài native (có GPU thì tự dùng; không GPU thì chạy CPU, vẫn nên cài native thay vì Docker):
 ```powershell
 winget install --id Ollama.Ollama -e
 ollama pull qwen2.5:3b
 ollama pull nomic-embed-text
 ollama run qwen2.5:3b "Trả lời bằng JSON: {\"ok\": true}"
 ```
-Model 7b và Postgres pgvector: làm theo [`labs/lab13-ai-integration/README.md`](../labs/lab13-ai-integration/README.md). Không có GPU: `docker compose --profile ollama-docker up -d` (chạy CPU, chậm).
+Model 7b và Postgres pgvector: làm theo [`labs/lab13-ai-integration/README.md`](../labs/lab13-ai-integration/README.md). Không có GPU: vẫn dùng Ollama native ở trên (chạy CPU, `3b` cho dev, `7b` chỉ khi eval). `docker compose --profile ollama-docker` chỉ dùng khi không cài native được: chậm hơn và ăn vào RAM giới hạn của WSL2.
 
 ## Đợt 6 — Python (trước A66)
 ```powershell

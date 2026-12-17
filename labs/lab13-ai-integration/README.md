@@ -2,15 +2,15 @@
 
 > 💸 **Free, không cần mua API key.** LLM chạy local bằng **Ollama**, endpoint **tương thích OpenAI** (`/v1/chat/completions`) → đổi sang provider trả phí sau này chỉ cần đổi `base-url` + `api-key`.
 
-## Setup — Windows + GPU 4GB VRAM
-1. **Cài Ollama bản Windows native** (không chạy trong Docker — native mới dùng GPU dễ dàng). Card NVIDIA: cập nhật driver mới nhất. Card AMD: xem danh sách GPU được Ollama hỗ trợ; không hỗ trợ thì Ollama tự chạy CPU.
+## Setup — Windows, 16 GB RAM, không GPU (Ollama chạy CPU)
+1. **Cài Ollama bản Windows native** (không chạy trong Docker: native không bị giới hạn RAM của WSL2 và nhanh hơn). Không có GPU thì Ollama tự chạy CPU. Có GPU NVIDIA/AMD được hỗ trợ thì Ollama tự dùng.
 2. Kéo model:
    ```powershell
-   ollama pull qwen2.5:3b          # ~2GB  → nằm gọn trong 4GB VRAM: nhanh, dùng khi dev/test
-   ollama pull qwen2.5:7b          # ~4.7GB → không vừa VRAM, Ollama tự chia GPU+CPU: chậm hơn nhưng JSON/tool calling tốt hơn
+   ollama pull qwen2.5:3b          # ~2GB RAM → CPU chạy tạm ổn: dùng khi dev/test hằng ngày
+   ollama pull qwen2.5:7b          # ~4.7GB RAM → trên CPU chậm (có thể 20–60s/câu): chỉ dùng khi eval; JSON/tool calling tốt hơn
    ollama pull nomic-embed-text    # embedding cho RAG, rất nhẹ
    ollama run qwen2.5:3b "Trả lời bằng JSON: {\"ok\": true}"
-   ollama ps                       # cột PROCESSOR: "100% GPU" hay "48%/52% CPU/GPU" — ghi lại vào SUBMISSION
+   ollama ps                       # cột PROCESSOR (máy không GPU sẽ là "100% CPU") + đo thời gian 1 câu trả lời → ghi vào SUBMISSION
    ```
 3. Postgres + pgvector: `docker compose up -d` (thư mục này).
 4. Kết nối:
@@ -19,9 +19,10 @@
    - Postgres: `jdbc:postgresql://localhost:5433/support` (app/app)
 
 **Lưu ý Windows:**
-- Docker Desktop (WSL2) mặc định lấy ~50% RAM. Khi chạy cả MySQL + LocalStack + pgvector + app, nếu thiếu thì chỉnh `%UserProfile%\.wslconfig` → `[wsl2] memory=12GB`.
+- Docker Desktop (WSL2) mặc định lấy ~50% RAM. Máy 16 GB: **giới hạn** `%UserProfile%\.wslconfig` → `[wsl2] memory=6GB` (đủ cho MySQL/pgvector) để chừa RAM cho Ollama native + IDE. Không chạy Docker và `7b` cùng lúc khi không cần.
 - Repo có `.gitattributes` giữ LF cho `.sh/.sql/.yml` — đừng để IDE đổi sang CRLF, script trong container sẽ lỗi.
-- **Chỉ 1 model nằm trong VRAM 4GB tại một thời điểm** → đổi qua lại 3b/7b sẽ mất thời gian load. Đây cũng là dữ kiện cho Must-4.
+- **CPU-only:** đổi qua lại 3b/7b mất thời gian load model; Ollama trên CPU gần như chỉ xử lý 1 request mỗi lúc. Đây cũng là dữ kiện cho Must-4.
+- **Timeout:** đặt theo model (≈20s cho `3b`, ≈60s cho `7b`); timeout của Resilience4j/CB phải ≥ timeout HTTP, nếu không CB mở liên tục. Ghi lý do vào SUBMISSION.
 
 > 🎯 Model nhỏ local **hay trả JSON sai, lan man, chậm** — đó là *tính năng*: bạn buộc phải làm validate / retry / fallback / concurrency limit thật.
 
@@ -41,7 +42,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
     base-url: http://localhost:11434
     model: qwen2.5:3b
     api-key: ${LLM_API_KEY:ollama}   # Ollama bỏ qua key; provider thật đọc từ env, KHÔNG commit
-    timeout: 20s
+    timeout: 20s                     # CPU-only: 3b ≈20s, 7b ≈60s
     prompt-version: v1
   ```
 - Thử 2 cách lấy JSON và so sánh: (a) prompt + `response_format: {"type":"json_object"}`; (b) API native Ollama `POST /api/chat` với `"format": <JSON schema>`. Dù cách nào vẫn **validate lại** (Jackson + Bean Validation).
@@ -58,11 +59,11 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 - Hoàn thiện [`eval/notes.jsonl`](eval/notes.jsonl) lên **≥30 note tự gán nhãn** (đã có format + 5 dòng mẫu). Bắt buộc có: tiếng Việt không dấu, trộn Anh–Việt, note mơ hồ (2 category), note rất dài, ≥3 note chứa injection.
 - Viết eval runner (test `@Tag("eval")` hoặc `main`) in bảng:
   | prompt | model | JSON hợp lệ % | category đúng % | urgency đúng % | p50/p95 latency | fallback % |
-- Chạy tối thiểu: `v1` vs `v2` (prompt cải tiến) × `qwen2.5:3b` vs `qwen2.5:7b`. Lưu kết quả `eval/results.md`. Kết luận chọn tổ hợp nào và **vì sao** (chất lượng vs latency).
+- Chạy tối thiểu: `v1` vs `v2` (prompt cải tiến) × `qwen2.5:3b` vs `qwen2.5:7b` (CPU-only: phần `7b` có thể mất ~1h — chạy giờ nghỉ, runner nên ghi kết quả từng dòng để chạy tiếp được nếu bị ngắt). Lưu kết quả `eval/results.md`. Kết luận chọn tổ hợp nào và **vì sao** (chất lượng vs latency).
 
 **Must-4 — Concurrency limit & backpressure (D43)**
 - Máy local chỉ phục vụ 1–2 request LLM song song. Giới hạn phía app (Resilience4j Bulkhead hoặc số consumer của queue).
-- Bắn 50 note cùng lúc → đo độ dài queue, thời gian chờ, CPU/GPU (`ollama ps`, Task Manager). Giải thích: nếu gọi thẳng đồng bộ thay vì qua queue thì chuyện gì xảy ra với HTTP thread pool?
+- Bắn ~10 note cùng lúc (máy CPU-only; có GPU thì 50) → đo độ dài queue, thời gian chờ, CPU/RAM (`ollama ps`, Task Manager). Giải thích: nếu gọi thẳng đồng bộ thay vì qua queue thì chuyện gì xảy ra với HTTP thread pool?
 
 ## 🟡 SHOULD (D44)
 **Should-1 — RAG nhỏ**
