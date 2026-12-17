@@ -1,4 +1,4 @@
-# SUBMISSION — Day XX: <tên lab>
+# SUBMISSION — S__ (← D__): <tên lab>
 
 ## 1. Đã làm gì
 - 

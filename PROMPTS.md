@@ -51,9 +51,9 @@ Phần mình đã vững, lướt qua: <...>
 ## 2. Kiểm tra note lý thuyết
 ```
 [Context ...]
-Đây là note D__ mình tự viết. Hãy:
+Đây là note S__ mình tự viết. Hãy:
 1) chỉ ra chỗ SAI hoặc hiểu nhầm (quan trọng nhất),
-2) chỗ còn hời hợt mà interviewer Dev3 sẽ đào sâu,
+2) chỗ còn hời hợt mà interviewer (Java backend / AI Engineer) sẽ đào sâu,
 3) hỏi mình 3 câu phản biện. Đừng viết lại note giúp mình.
 <dán note>
 ```
@@ -78,25 +78,25 @@ git log --oneline -5                                                   # đếm 
 Diff dài → script tự chia `review-pack-1-of-N.md`… Gửi lần lượt, mỗi phần 1 tin.
 ```
 [Context ...]
-Review bài D__ theo khung trong REVIEW_WORKFLOW.md:
-- Điểm /10 + mức (Dev2 / Dev2.5 / Dev3)
+Review bài S__ theo khung trong REVIEW_WORKFLOW.md:
+- Điểm /10 + mức (Junior / Mid / Senior) cho vị trí Java backend + AI
 - Must-fix / Should-fix / Nit (kèm file:dòng)
 - 3–5 câu hỏi phản biện kiểu interviewer
-Đối chiếu với Definition of Done: <copy dòng DoD của ngày D tương ứng trong PLAN.md; bài Lite thì nêu phần đã làm>
+Đối chiếu với yêu cầu: <copy dòng S__ trong PLAN-30.md + DoD của ngày ở cột ← D trong PLAN.md; chỉ chấm phần PLAN-30 yêu cầu, phần đã thay thế (vd SQS → @Async ở S16) không trừ điểm>
 (Nếu có nhiều phần: "Đây là phần 1/N, đợi đủ rồi mới review.")
 <dán review-pack.md>
 ```
-Sau review: ghi điểm + Must-fix vào Tracking của [`PLAN-30.md`](PLAN-30.md), đổi Status ngày D bên [`PLAN.md`](PLAN.md) (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md`.
+Sau review: ghi điểm + Must-fix vào Tracking của [`PLAN-30.md`](PLAN-30.md) (✅ / 🟡); trả lời câu phản biện ở mục 7 "Defense" trong `SUBMISSION.md` (lab lớn) hoặc ngay trong chat.
 
 ## 5. Bảo vệ bài (trả lời phản biện)
 ```
 [Context ...]
-Đây là câu hỏi phản biện từ lần review D__ và câu trả lời của mình.
+Đây là câu hỏi phản biện từ lần review S__ và câu trả lời của mình.
 Chấm từng câu (đạt / chưa đạt + vì sao), hỏi vặn thêm 1 câu cho câu yếu nhất.
 <dán câu hỏi + trả lời>
 ```
 
-## 6. Debug lỗi môi trường (Docker, Maven, Ollama, LocalStack…)
+## 6. Debug lỗi môi trường (Docker, Maven, Ollama, Testcontainers…)
 Phần này không cần tự vật lộn — hỏi thẳng.
 ```
 [Context ...]
@@ -118,7 +118,7 @@ câu nào sai thì đưa 1 câu hỏi tương tự để mình làm lại. Cuố
 ## 8. Mock interview
 ```
 [Context ...]
-Đóng vai interviewer đánh giá lên Dev3 (Java backend, AWS). Phạm vi: <Unit __ | toàn bộ>.
+Đóng vai interviewer tuyển Java backend dev làm AI integration (Spring + LLM). Phạm vi: <Spring (S10) | Spring deep-dive + AI backend (S30)>.
 Hỏi TỪNG câu một, đợi mình trả lời, rồi hỏi vặn sâu thêm 1–2 lớp (follow-up) trước khi sang câu mới.
 Không nhận xét giữa chừng. Khi mình gõ "kết thúc": chấm theo từng chủ đề, chỉ ra câu trả lời yếu nhất và cách trả lời tốt hơn.
 Bắt đầu bằng: "Kể về một sự cố production bạn từng xử lý".

@@ -1,4 +1,4 @@
-# Lab 13 — AI Integration & Final Review (PLAN-AI A27–A34 · PLAN D40–D47 · Syl. Day 25–27)
+# Lab 13 — AI Integration & Final Review (PLAN-30 S13–S26 · PLAN-AI A27–A34 · PLAN D40–D47 · Syl. Day 25–27)
 
 > 💸 **Free, không cần mua API key.** LLM chạy local bằng **Ollama**, endpoint **tương thích OpenAI** (`/v1/chat/completions`) → đổi sang provider trả phí sau này chỉ cần đổi `base-url` + `api-key`.
 
@@ -48,6 +48,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 
 **Must-2 — Production concerns (D42)**
 - `POST /api/v1/orders/{id}/notes` → `202 Accepted`; xử lý qua queue (SQS/LocalStack Day 18); kết quả lưu DB; `GET` xem kết quả.
+  - **PLAN-30 (S16):** thay queue bằng `@Async` + bảng job trong DB (status `PENDING/DONE/FAILED`). SQS làm bù sau S30.
 - Timeout, retry giới hạn, circuit breaker (Day 20). Metric Micrometer: latency, token usage (`usage`), số lần fallback.
 - Mask PII trước khi gửi (email, phone, địa chỉ).
 - Prompt injection: tách instruction / user content bằng delimiter; output LLM **không** điều khiển hành động (không tự refund).
