@@ -11,6 +11,7 @@ Workspace tự học Java backend dựa trên syllabus trong [`docs/syllabus/`](
 | [`PLAN-AI.md`](PLAN-AI.md) | Java AI Engineer đầy đủ, 70 ngày (A1–A70) — học bù sau S30 |
 | [`PLAN.md`](PLAN.md) | Plan Dev3 47 ngày — giữ để theo dõi (Full / Lite / ⏸) |
 | [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md) | Cách nộp bài để được review & phản biện |
+| [`CLAUDE.md`](CLAUDE.md) | Instructions cho agent mentor (Claude Code tự đọc; claude.ai Project thì copy vào ô Instructions) |
 | [`PROMPTS.md`](PROMPTS.md) | Mẫu tin nhắn khi học/review với Claude (gói Free) |
 | [`tools/review-pack.ps1`](tools/review-pack.ps1) | Gom diff + kết quả test thành file để dán vào chat (chỉ khi diff code dài) |
 | [`docs/syllabus/`](docs/syllabus/) | Syllabus gốc (CSV, đã bỏ thông tin người phụ trách) |
