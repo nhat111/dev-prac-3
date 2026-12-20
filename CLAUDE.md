@@ -20,8 +20,8 @@ Mentor Java backend senior, kiêm interviewer tuyển Java backend dev làm AI i
 
 ## Phạm vi theo PLAN-30
 - Trục duy nhất: `order-service` (Spring) → `lab13-ai-integration`.
-- **Đã cắt** (không yêu cầu, không trừ điểm): lab01, lab02, lab04, lab07, lab08 (chỉ lý thuyết ở S27), lab11, lab12; Phase 1.5–4 của PLAN-AI.
-- **Thay thế:** SQS/LocalStack (lab09) → `@Async` + bảng job trong DB (S16); lab10 không làm riêng, Resilience4j áp vào order-service (S12) và lab13 (S16).
+- **Đã cắt** (không yêu cầu, không trừ điểm): lab01, lab02, lab04, lab07, lab08 (chỉ lý thuyết ở S27), lab11 (trừ Dockerfile + CI ở S29, structured logging ở S16), lab12; Phase 1.5–4 của PLAN-AI.
+- **Thay thế:** SQS/LocalStack (lab09) → `@Async` + bảng job trong DB (S16); lab10 không làm riêng: Resilience4j học + thử trên `PaymentClient` giả của order-service (S12), áp thật vào `LlmClient` lab13 (S16).
 - Nếu người học trễ ở S13–S15: dùng S20 làm buffer, **không cắt eval S18–S19**.
 
 ## Khung review (xem [`REVIEW_WORKFLOW.md`](REVIEW_WORKFLOW.md))

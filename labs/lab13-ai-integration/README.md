@@ -61,7 +61,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
   | prompt | model | JSON hợp lệ % | category đúng % | urgency đúng % | p50/p95 latency | fallback % |
 - Chạy tối thiểu: `v1` vs `v2` (prompt cải tiến) × `qwen2.5:3b` vs `qwen2.5:7b` (CPU-only: phần `7b` có thể mất ~1h — chạy giờ nghỉ, runner nên ghi kết quả từng dòng để chạy tiếp được nếu bị ngắt). Lưu kết quả `eval/results.md`. Kết luận chọn tổ hợp nào và **vì sao** (chất lượng vs latency).
 
-**Must-4 — Concurrency limit & backpressure (D43)**
+**Must-4 — Concurrency limit & backpressure (D43 · PLAN-30 S17)**
 - Máy local chỉ phục vụ 1–2 request LLM song song. Giới hạn phía app (Resilience4j Bulkhead hoặc số consumer của queue).
 - Bắn ~10 note cùng lúc (máy CPU-only; có GPU thì 50) → đo độ dài queue, thời gian chờ, CPU/RAM (`ollama ps`, Task Manager). Giải thích: nếu gọi thẳng đồng bộ thay vì qua queue thì chuyện gì xảy ra với HTTP thread pool?
 
@@ -77,7 +77,7 @@ Khách gửi ghi chú/khiếu nại cho đơn hàng → backend gọi LLM:
 
 ## 🟢 BONUS (D45)
 - **Tool calling** (`qwen2.5:7b`): model gọi `getOrderStatus(orderId)`. Backend **phải kiểm quyền** bằng chính rule ownership của [`lab05-security`](../lab05-security/) (tool chạy với quyền của user gửi note, không phải quyền "hệ thống") — note của khách A đòi xem đơn của khách B → chặn. Viết test cho case này.
-- **Streaming SSE** câu trả lời gợi ý; xử lý client ngắt giữa chừng (huỷ request tới Ollama).
+- **Streaming SSE** câu trả lời gợi ý (PLAN-30 S25); xử lý client ngắt giữa chừng (huỷ request tới Ollama).
 
 ## Test bắt buộc (dùng `FakeLlmClient` → CI không cần Ollama)
 - Output hợp lệ / sai schema (retry → fallback) / timeout / CB mở.
