@@ -4,10 +4,10 @@ services:
   elasticmq:
     image: softwaremill/elasticmq-native
     container_name: ftjava-elasticmq
-    ports: ["9324:9324", "9325:9325"]   # 9324 = SQS API, 9325 = web UI
+    ports: ["127.0.0.1:9324:9324", "127.0.0.1:9325:9325"]   # 9324 = SQS API, 9325 = web UI
   s3mock:
     image: adobe/s3mock
     container_name: ftjava-s3mock
     environment:
       COM_ADOBE_TESTING_S3MOCK_STORE_INITIAL_BUCKETS: invoices
-    ports: ["9090:9090"]
+    ports: ["127.0.0.1:9090:9090"]
